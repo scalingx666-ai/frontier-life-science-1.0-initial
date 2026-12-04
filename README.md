@@ -79,6 +79,26 @@ dataset/tasks/<task>/
 - **Grading.** The verifier holds the paper's measured *C. elegans* lifespan labels (57 of 1,256 extend lifespan, base rate 4.5%), which are absent from the image: ≥ 2 of the top 20 and ≥ 7 of the top 50 must be real lifespan extenders, and the ranking must reach rank AUC ≥ 0.58. The released checkpoint reaches 3/20, 9/50 and AUC 0.6543, so a faithful run has margin and a model-free ordering does not.
 - **Negative cases checked.** Ranking on lipophilicity, molecular weight, name order or `pert_id` order → 0; a score that is not non-increasing with rank → 0.
 
+## Contributing
+
+Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before opening a pull request; it is the acceptance gate and it is
+strict. In short, a task is mergeable only when all five hold:
+
+1. The reference solution **runs the authors' released code** (vendored repo, or pinned commit). No
+   reimplementation, no surrogate model, no "simplified equivalent".
+2. The agent receives the paper's **inputs**, never its results. Every graded number traces to a paper table,
+   a repository frozen output, or a deterministic run of the released code.
+3. `bash tools/verify_in_docker.sh dataset/tasks/<task>` reaches `reward=1.0` offline on a clean
+   `linux/arm64` build, with all versions pinned.
+4. At least one plausible wrong submission is demonstrated at `reward=0.0`.
+5. `instruction.md` is a specification: imperative first sentence, inputs with paths and irregularities,
+   exact deliverable schema, explicit grading rule, fixed closing line matching `[agent].timeout_sec`.
+
+**Auto-rejected:** recomputing a mean/ranking/correlation over a published leaderboard, ranking tools by
+copying numbers out of a released workbook, counting rows in a released mapping file, statistics over
+released metadata, or any task whose answer can be produced without executing the paper's method. The agent's
+work must be execution of someone's method, not arithmetic on someone's results.
+
 ## Rules this set follows
 
 `TASK_ANATOMY.md` and `STYLE.md` are included and are normative.

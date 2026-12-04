@@ -1,0 +1,1257 @@
+pert_id,drug_name,extend_lifespan,reduce_lifespan,Percent change in [%] lifespan,P-value,FDR
+P0,(S)-ENBA,0,0,0,0.76,0.997
+P1,"1,3-Dimethyl-8-phenylxanthine",0,0,-4,0.681,0.997
+P2,"1,3-Dipropyl-7-methylxanthine",0,0,0,0.577,0.997
+P3,"1,3-Dipropyl-8-p-sulfophenylxanthine",0,0,-3,0.826,0.997
+P4,"1,7-Dimethylxanthine",0,0,4,0.738,0.997
+P5,"1-Allyl-3,7-dimethyl-8-p-sulfophenylxanthine",0,0,-2,0.933,0.997
+P6,2-Chloroadenosine,0,0,19,0.317,0.897
+P7,2-Phenylaminoadenosine,0,0,18,0.024,0.235
+P8,"3,7-Dimethyl-I-propargylxanthine",0,0,-15,0.078,0.492
+P9,3-Isobutyl-1-methylxanthine,0,0,-8,0.269,0.834
+P10,3-n-Propylxanthine,0,0,2,0.752,0.997
+P11,5'-N-Ethylcarboxamidoadenosine,0,0,-5,0.467,0.995
+P12,5'-N-Methyl carboxamidoadenosine,0,0,-2,0.823,0.997
+P13,"7-Chloro-4-hydroxy-2-phenyl-1,8-naphthyridine",0,0,7,0.539,0.997
+P14,8-(3-Chlorostyryl)caffeine,0,0,0,0.649,0.997
+P15,8-(p-Sulfophenyl)theophylline,0,0,-1,0.958,0.997
+P16,"8-Cyclopentyl-1,3-dimethylxanthine",0,0,0,0.757,0.997
+P17,"8-Cyclopentyl-1,3-dipropylxanthine",0,0,-1,0.829,0.997
+P18,AB-MECA,0,0,10,0.503,0.996
+P19,Adenosine,0,0,5,0.945,0.997
+P20,Alloxazine,0,0,-4,0.429,0.977
+P21,Aminophylline ethylenediamine,0,0,1,0.9,0.997
+P22,Caffeine,0,0,-2,0.709,0.997
+P23,CGS-15943,0,0,-5,0.916,0.997
+P24,CGS-21680 hydrochloride,0,0,-3,0.884,0.997
+P26,Dilazep hydrochloride,0,0,9,0.311,0.893
+P27,Dipyridamole,0,0,-10,0.276,0.843
+P28,erythro-9-(2-Hydroxy-3-nonyl)adenine hydrochloride,0,0,13,0.609,0.997
+P29,Etazolate hydrochloride,0,0,-7,0.489,0.996
+P30,FSCPX,0,0,18,0.189,0.743
+P31,GR 79236X,0,0,3,0.91,0.997
+P32,HE-NECA,0,0,16,0.099,0.56
+P33,IB-MECA,0,0,-18,0.172,0.717
+P34,Metrifudil,0,0,1,0.662,0.997
+P35,MRS 1523,0,0,4,0.503,0.996
+P36,MRS 1754,0,0,4,0.844,0.997
+P38,N6-2-(4-Aminophenyl)ethyladenosine,0,0,-4,0.671,0.997
+P39,N6-2-Phenylethyladenosine,0,0,5,0.393,0.951
+P40,N6-Cyclohexyladenosine,0,0,-4,0.979,0.997
+P41,N6-Cyclopentyl-9-methyladenine,0,0,11,0.153,0.681
+P42,N6-Cyclopentyladenosine,0,0,26,0.023,0.232
+P43,N6-Methyladenosine,0,0,3,0.788,0.997
+P44,N6-Phenyladenosine,0,0,-4,0.68,0.997
+P45,Propentofylline,0,0,-3,0.687,0.997
+P46,R(-)-N6-(2-Phenylisopropyl)adenosine,0,0,-3,0.619,0.997
+P47,S-(4-Nitrobenzyl)-6-thioguanosine,0,0,9,0.158,0.691
+P48,S-(4-Nitrobenzyl)-6-thioinosine,0,0,0,0.811,0.997
+P49,Theobromine,0,0,-2,0.983,0.997
+P50,Theophylline,0,0,0,0.119,0.606
+P51,VUF 5574,0,1,-16,0.001,0.02
+P52,Xanthine amine congener,0,0,-6,0.35,0.925
+P53,S(-)-Pindolol,0,0,0,0.72,0.997
+P54,(-)-alpha-Methylnorepinephrine,0,0,-3,0.971,0.997
+P55,(-)-Ephedrine hemisulfate,0,0,11,0.276,0.843
+P56,(-)-Epinephrine bitartrate,0,0,6,0.697,0.997
+P57,(-)-Isoproterenol hydrochloride,0,0,-3,0.983,0.997
+P58,(+/-)-Atenolol,0,0,10,0.419,0.968
+P59,(+/-)-CGP-12177A hydrochloride,0,0,7,0.34,0.917
+P60,(+/-)-Epinephrine hydrochloride,0,0,10,0.321,0.903
+P61,(+/-)-Isoproterenol hydrochloride,0,0,0,0.78,0.997
+P62,(+/-)-Metoprolol (+)-tartrate,0,0,5,0.71,0.997
+P64,(+/-)-Normetanephrine hydrochloride,0,0,6,0.627,0.997
+P65,(+/-)-Octopamine hydrochloride,0,1,-13,0.031,0.274
+P66,(+/-)-Propranolol hydrochloride,0,0,7,0.115,0.595
+P67,(+/-)-Sotalol hydrochloride,0,0,-2,0.728,0.997
+P68,(+/-)-Synephrine,0,1,-6,0.031,0.27
+P69,(+/-)-Vanillylmandelic acid,0,0,-2,0.796,0.997
+P70,(S)-(-)-propafenone hydrochloride,0,0,-4,0.751,0.997
+P71,(S)-Propranolol hydrochloride,0,0,14,0.175,0.721
+P72,6-Fluoronorepinephrine hydrochloride,0,0,-2,0.579,0.997
+P73,6-Hydroxy-DL-DOPA,0,0,-9,0.513,0.996
+P74,A-315456,0,0,-9,0.264,0.83
+P75,Albuterol hemisulfate,0,0,-6,0.165,0.705
+P76,Alprenolol hydrochloride,0,0,1,0.577,0.997
+P77,Amiodarone hydrochloride,0,1,-50,0.0,0.0
+P78,Amitriptyline hydrochloride,0,0,20,0.091,0.533
+P79,Amoxapine,1,0,39,0.0,0.001
+P80,Benoxathian hydrochloride,0,0,6,0.327,0.904
+P81,Betaxolol hydrochloride,0,0,-9,0.367,0.937
+P82,B-HT 933 dihydrochloride,0,0,-8,0.199,0.755
+P83,Bisoprolol hemifumarate salt,0,0,4,0.487,0.996
+P84,Bretylium tosylate,0,0,-4,0.761,0.997
+P85,BRL 37344 sodium,0,0,-8,0.57,0.997
+P86,Bromoacetyl alprenolol menthane,0,1,-21,0.007,0.103
+P87,CGP 20712A methanesulfonate,0,0,3,0.345,0.923
+P88,Chloroethylclonidine dihydrochloride,0,0,-4,0.914,0.997
+P89,Cirazoline hydrochloride,0,0,7,0.102,0.56
+P90,"CL 316,243",0,0,6,0.557,0.997
+P91,Clonidine hydrochloride,0,0,3,0.631,0.997
+P92,Desipramine hydrochloride,0,0,7,0.314,0.897
+P93,Dobutamine hydrochloride,0,0,8,0.524,0.997
+P94,Doxazosin mesylate,1,0,11,0.017,0.186
+P95,Doxepin hydrochloride,0,0,15,0.017,0.186
+P96,DSP-4 hydrochloride,0,0,2,0.806,0.997
+P97,Fenoterol hydrobromide,0,0,5,0.67,0.997
+P98,Fenspiride hydrochloride,0,0,4,0.777,0.997
+P99,Fiduxosin hydrochloride,0,0,-11,0.282,0.853
+P100,Formoterol,0,0,2,0.379,0.946
+P101,Guanabenz acetate,1,0,19,0.03,0.269
+P102,Guanfacine hydrochloride,1,0,27,0.014,0.168
+P103,"ICI 118,551 hydrochloride",0,0,0,0.791,0.997
+P104,Imiloxan hydrochloride,0,0,0,0.918,0.997
+P105,Isotharine mesylate,0,0,0,0.738,0.997
+P106,L(-)-Norepinephrine bitartrate,0,0,6,0.574,0.997
+P107,"L-765,314",0,0,3,0.017,0.186
+P108,Labetalol hydrochloride,0,0,11,0.307,0.885
+P109,Maprotiline hydrochloride,0,0,10,0.103,0.56
+P110,Metaproterenol hemisulfate,0,0,2,0.659,0.997
+P111,Methoxamine hydrochloride,0,0,3,0.786,0.997
+P113,MHPG sulfate potassium,0,0,11,0.389,0.95
+P114,MK-912,0,0,8,0.058,0.421
+P115,Moxisylyte hydrochloride,0,0,-8,0.426,0.973
+P116,Moxonidine hydrochloride,0,0,0,0.735,0.997
+P117,Naftopidil dihydrochloride,1,0,14,0.018,0.187
+P118,Naphazoline hydrochloride,0,0,2,0.74,0.997
+P119,Nisoxetine hydrochloride,0,0,0,0.791,0.997
+P120,Nortriptyline hydrochloride,1,0,26,0.0,0.001
+P121,Nylidrin hydrochloride,0,0,-12,0.298,0.871
+P122,Oxymetazoline hydrochloride,0,0,-6,0.975,0.997
+P123,p-Aminoclonidine hydrochloride,0,0,-6,0.395,0.951
+P124,Phenoxybenzamine hydrochloride,0,0,-4,0.713,0.997
+P125,Phentolamine mesylate,0,0,3,0.839,0.997
+P126,Phenylephrine hydrochloride,0,0,-5,0.118,0.606
+P127,Pindolol,0,0,-11,0.058,0.421
+P128,p-Iodoclonidine hydrochloride,0,0,5,0.442,0.985
+P129,Prazosin hydrochloride,0,0,6,0.223,0.787
+P130,Protriptyline hydrochloride,0,0,11,0.228,0.787
+P131,R(-)-Denopamine,0,0,-6,0.903,0.997
+P132,R(-)-Isoproterenol (+)-bitartrate,0,0,6,0.496,0.996
+P133,R(+)-Atenolol,0,0,1,0.742,0.997
+P134,Rauwolscine hydrochloride,0,0,16,0.144,0.661
+P135,Ritodrine hydrochloride,0,0,6,0.907,0.997
+P136,RX 821002 hydrochloride,0,0,-1,0.84,0.997
+P137,S(-)-Atenolol,0,0,-2,0.703,0.997
+P138,S(-)-Timolol maleate,0,0,-2,0.606,0.997
+P139,S(+)-Isoproterenol (+)-bitartrate,0,0,1,0.764,0.997
+P140,Salbutamol,0,0,0,0.869,0.997
+P141,Salmeterol xinafoate,0,0,-12,0.098,0.56
+P142,SKF 86466,0,0,2,0.469,0.995
+P143,SR 59230A oxalate,0,0,-3,0.271,0.836
+P144,Terazosin hydrochloride,0,0,-5,0.384,0.948
+P145,Terbutaline hemisulfate,0,0,3,0.492,0.996
+P146,Tetrahydrozoline hydrochloride,0,0,14,0.563,0.997
+P147,Tomoxetine,0,0,0,0.705,0.997
+P148,Tulobuterol hydrochloride,0,0,0,0.851,0.997
+P149,"UK 14,304",0,0,5,0.457,0.99
+P150,Urapidil hydrochloride,0,0,9,0.334,0.908
+P151,"Urapidil, 5-Methyl-",0,0,-3,0.585,0.997
+P152,WB-4101 hydrochloride,0,0,-4,0.704,0.997
+P153,Xamoterol hemifumarate,0,0,12,0.377,0.944
+P154,Xylazine hydrochloride,0,0,14,0.178,0.726
+P155,Xylometazoline hydrochloride,0,0,7,0.624,0.997
+P156,Yohimbine hydrochloride,0,0,8,0.316,0.897
+P157,DL-alpha-Difluoromethylornithine hydrochloride,0,0,-4,0.841,0.997
+P158,Aminopterin,0,0,8,0.513,0.996
+P159,Cefaclor,0,0,0,0.754,0.997
+P160,Cefazolin sodium,0,0,-9,0.077,0.487
+P161,Cefmetazole sodium,0,0,-5,0.618,0.997
+P162,Cefotaxime sodium,0,0,7,0.114,0.595
+P163,Cefsulodin sodium salt hydrate,0,0,8,0.343,0.92
+P164,Ceftriaxone sodium,0,0,28,0.002,0.034
+P165,Cephalexin hydrate,0,0,12,0.103,0.56
+P166,Cephalosporin C zinc salt,0,0,0,0.684,0.997
+P167,Cephalothin sodium,0,0,6,0.722,0.997
+P168,Cephapirin sodium,0,0,5,0.805,0.997
+P169,Cephradine,0,0,10,0.583,0.997
+P170,Cinoxacin,0,0,1,0.941,0.997
+P171,Demeclocycline hydrochloride,1,0,16,0.089,0.53
+P172,Doxycycline hydrochloride,1,0,29,0.018,0.187
+P173,Lomefloxacin hydrochloride,0,0,12,0.128,0.627
+P174,Mevastatin,0,0,-2,0.665,0.997
+P175,Minocycline hydrochloride,1,0,15,0.052,0.394
+P176,Nalidixic acid sodium,0,0,9,0.015,0.174
+P177,Niclosamide,0,1,-21,0.0,0.0
+P178,Ofloxacin,0,0,8,0.212,0.776
+P179,Oxolinic acid,0,0,8,0.255,0.82
+P180,Paromomycin sulfate,0,0,5,0.947,0.997
+P181,Phosphomycin disodium,0,0,-7,0.616,0.997
+P182,Praziquantel,0,0,-5,0.465,0.995
+P183,Pyrazinecarboxamide,0,0,-2,0.778,0.997
+P184,Thiolactomycin,0,0,2,0.47,0.995
+P185,Trimethoprim,0,0,14,0.028,0.255
+P186,Vancomycin hydrochloride,0,0,5,0.252,0.817
+P187,"5,5-Diphenylhydantoin",0,0,-1,0.898,0.997
+P188,Carbamazepine,0,0,2,0.728,0.997
+P189,Ethosuximide,0,0,3,0.797,0.997
+P190,Foliosidine,0,0,-4,0.609,0.997
+P191,Gabapentin,0,0,-2,0.983,0.997
+P192,Lamotrigine,0,0,-3,0.718,0.997
+P193,N-(4-Amino-2-chlorophenyl)phthalimide,0,0,4,0.789,0.997
+P194,Phenytoin sodium,0,0,-5,0.959,0.997
+P195,Primidone,0,0,7,0.894,0.997
+P196,Valproic acid sodium,0,0,-2,0.947,0.997
+P197,Zonisamide sodium,0,0,-4,0.455,0.99
+P198,(S)-(+)-Camptothecin,0,0,8,0.875,0.997
+P199,"1,5-Isoquinolinediol",0,0,0,0.894,0.997
+P200,3-aminobenzamide,0,0,-12,0.162,0.7
+P201,"4-Amino-1,8-naphthalimide",0,0,-4,0.375,0.944
+P202,Aurintricarboxylic acid,0,0,-6,0.657,0.997
+P203,Benzamide,0,0,-4,0.881,0.997
+P204,beta-Lapachone,0,0,-8,0.058,0.422
+P205,Emetine dihydrochloride hydrate,0,0,9,0.188,0.743
+P206,Etoposide,0,0,2,0.946,0.997
+P207,Imiquimod,0,0,3,0.566,0.997
+P208,m-Iodobenzylguanidine hemisulfate,0,0,-7,0.392,0.951
+P209,Pifithrin-mu,0,0,-1,0.461,0.993
+P210,Retinoic acid,0,0,1,0.807,0.997
+P211,Sobuzoxane,0,0,6,0.413,0.966
+P212,XK469,0,0,8,0.412,0.966
+P214,CB34,0,0,5,0.615,0.997
+P215,Flumazenil,0,0,6,0.586,0.997
+P216,"L-655,708",0,0,20,0.073,0.471
+P217,"Methyl 6,7-dimethoxy-4-ethyl-beta-carboline-3-carboxylate",0,0,17,0.038,0.316
+P218,Methyl beta-carboline-3-carboxylate,0,0,3,0.688,0.997
+P219,"N,N-Dihexyl-2-(4-fluorophenyl)indole-3-acetamide",0,0,20,0.043,0.351
+P220,(+/-)-p-Aminoglutethimide,0,0,17,0.104,0.563
+P221,"1,10-Phenanthroline monohydrate",0,1,-19,0.0,0.003
+P222,1-Deoxynojirimycin hydrochloride,0,0,-2,0.636,0.997
+P223,"2,2'-Bipyridyl",0,0,6,0.56,0.997
+P225,2-Chloro-2-deoxy-D-glucose,0,0,8,0.615,0.997
+P226,"3,4-Dichloroisocoumarin",1,0,28,0.052,0.394
+P227,3-Hydroxybenzylhydrazine dihydrochloride,0,0,1,0.692,0.997
+P228,4-(2-Aminoethyl)benzenesulfonyl fluoride hydrochloride,0,0,1,0.922,0.997
+P229,4-Aminobenzamidine dihydrochloride,0,0,-8,0.623,0.997
+P230,4-Chloromercuribenzoic acid,0,1,-46,0.0,0.0
+P231,4-Hydroxybenzhydrazide,0,0,10,0.197,0.754
+P232,4-Methylpyrazole hydrochloride,0,0,2,0.905,0.997
+P233,Acetamide,0,0,1,0.832,0.997
+P234,Acetazolamide,0,0,-13,0.089,0.53
+P235,Actinonin,0,0,-2,0.61,0.997
+P236,Benserazide hydrochloride,0,0,2,0.976,0.997
+P237,Benzamidine hydrochloride,0,0,5,0.79,0.997
+P238,Bestatin hydrochloride,0,0,-10,0.37,0.939
+P239,beta-Chloro-L-alanine hydrochloride,0,0,1,0.921,0.997
+P240,Betaine hydrochloride,0,0,12,0.324,0.904
+P241,Chlorothiazide,0,0,-3,0.985,0.997
+P242,Diethylenetriaminepentaacetic acid,0,0,9,0.183,0.737
+P243,E-64,0,0,-3,0.839,0.997
+P244,Epibestatin hydrochloride,0,0,-2,0.786,0.997
+P246,Furafylline,0,0,-9,0.648,0.997
+P247,Hydrochlorothiazide,0,0,14,0.108,0.571
+P248,Iodoacetamide,0,0,10,0.129,0.63
+P249,L-allylglycine,0,0,-11,0.098,0.56
+P250,L-alpha-Methyl DOPA,0,0,10,0.126,0.624
+P251,L-azetidine-2-carboxylic acid,0,0,-6,0.445,0.985
+P252,"L-Leucinethiol, oxidized dihydrochloride",0,0,5,0.723,0.997
+P253,N-Ethylmaleimide,0,0,1,0.693,0.997
+P254,N-p-Tosyl-L-phenylalanine chloromethyl ketone,0,0,2,0.663,0.997
+P255,O-(Carboxymethyl)hydroxylamine hemihydrochloride,0,0,-6,0.706,0.997
+P256,"P1,P4-Di(adenosine-5')tetraphosphate triammonium",0,0,-14,0.089,0.53
+P257,"PD 404,182",0,0,0,0.563,0.997
+P258,Phosphoramidon disodium,0,0,0,0.973,0.997
+P259,S-(-)-Carbidopa,0,0,-2,0.706,0.997
+P260,Sodium Oxamate,0,0,-13,0.181,0.733
+P261,Tetraethylthiuram disulfide,0,0,-3,0.805,0.997
+P262,Tetraisopropyl pyrophosphoramide,0,0,-6,0.94,0.997
+P263,Z-L-Phe chloromethyl ketone,0,0,-3,0.872,0.997
+P264,(+/-)-Bay K 8644,0,0,12,0.269,0.834
+P265,(+/-)-Methoxyverapamil hydrochloride,0,0,-6,0.297,0.871
+P266,(+/-)-Verapamil hydrochloride,0,0,12,0.204,0.76
+P267,Bepridil hydrochloride,0,0,-6,0.549,0.997
+P268,Cilnidipine,0,0,-8,0.926,0.997
+P269,Cinnarizine,1,0,11,0.018,0.187
+P270,Diltiazem hydrochloride,0,0,-2,0.982,0.997
+P271,Felodipine,0,1,-54,0.0,0.0
+P272,FPL 64176,0,0,-8,0.478,0.996
+P273,Mibefradil dihydrochloride,0,0,-4,0.637,0.997
+P274,MRS 1845,0,0,0,1.0,1.0
+P275,Nicardipine hydrochloride,1,0,20,0.002,0.027
+P276,Nifedipine,0,0,6,0.199,0.755
+P277,Nimodipine,0,0,7,0.066,0.451
+P278,Nitrendipine,1,0,12,0.009,0.12
+P279,NNC 55-0396,0,1,-26,0.021,0.215
+P280,Phloretin,0,0,-1,0.606,0.997
+P281,SKF 96365,0,0,-3,0.982,0.997
+P282,YS-035 hydrochloride,0,0,12,0.065,0.448
+P283,"( R)-(+)-WIN 55,212-2 mesylate",0,0,8,0.462,0.993
+P284,CP55940,0,0,-1,0.596,0.997
+P285,JWH-015,0,0,-6,0.891,0.997
+P286,N-arachidonylglycine,0,0,8,0.166,0.705
+P287,Palmitoylethanolamide,0,0,-8,0.183,0.737
+P288,5-Fluorouracil,0,0,5,0.84,0.997
+P289,Apigenin,0,0,3,0.865,0.997
+P290,Bay 11-7085,0,0,-2,0.491,0.996
+P291,Caffeic acid phenethyl ester,0,0,3,0.675,0.997
+P292,Daidzein,0,0,-1,0.96,0.997
+P293,Ellipticine,0,0,8,0.234,0.787
+P294,Fusidic acid sodium,0,0,1,0.926,0.997
+P295,Ganciclovir,0,0,-9,0.21,0.773
+P296,MDL 28170,0,0,0,0.958,0.997
+P297,Pyrocatechol,0,0,8,0.338,0.914
+P298,Retinoic acid p-hydroxyanilide,0,0,-3,0.82,0.997
+P299,Ribavirin,0,0,-12,0.403,0.957
+P300,Se-(methyl)selenocysteine hydrochloride,0,1,-64,0.0,0.0
+P301,SU 9516,0,0,7,0.793,0.997
+P302,TG003,0,0,-3,0.262,0.827
+P303,(+)-Catechin Hydrate,0,0,8,0.186,0.741
+P304,(+/-)-alpha-Lipoic Acid,0,0,-6,0.95,0.997
+P305,(+/-)-Taxifolin,0,0,2,0.467,0.995
+P306,"2,3-Dimethoxy-1,4-naphthoquinone",0,1,-15,0.034,0.292
+P307,3-Nitropropionic acid,0,0,-9,0.23,0.787
+P308,"5,5-Dimethyl-1-pyrroline-N-oxide",0,0,7,0.505,0.996
+P309,Allopurinol,0,0,-10,0.134,0.642
+P310,Amifostine,0,0,-4,0.704,0.997
+P311,Astaxanthin,0,0,17,0.234,0.787
+P312,Caffeic Acid,0,0,5,0.742,0.997
+P313,Hypotaurine,0,0,1,0.854,0.997
+P314,Isoxanthopterin,0,0,0,0.945,0.997
+P315,L-Canavanine,0,0,5,0.837,0.997
+P316,Lonidamine,0,0,-3,0.932,0.997
+P317,Morin,0,0,10,0.267,0.833
+P318,"N,N,N',N'-Tetramethylazodicarboxamide",0,0,1,0.588,0.997
+P319,Rotenone,0,1,-43,0.0,0.0
+P320,U-74389G maleate,0,0,6,0.39,0.95
+P321,CR 2945,0,0,-11,0.214,0.776
+P322,Lorglumide sodium,0,0,-6,0.347,0.923
+P323,Proglumide,0,0,2,0.366,0.937
+P324,(-)-Cotinine,0,0,1,0.484,0.996
+P325,(-)-Eseroline fumarate,0,0,4,0.948,0.997
+P326,(-)-Nicotine hydrogen tartrate salt,0,0,9,0.435,0.983
+P327,(-)-Physostigmine,0,0,11,0.232,0.787
+P328,(-)-Scopolamine hydrobromide,0,0,-11,0.243,0.798
+P329,(-)-Scopolamine methyl bromide,0,0,1,0.843,0.997
+P330,(-)-Scopolamine methyl nitrate,0,0,3,0.858,0.997
+P331,"(-)-Scopolamine,n-Butyl-, bromide",0,0,-1,0.736,0.997
+P332,(+)-cis-Dioxolane iodide,0,0,5,0.821,0.997
+P333,(+)-Nicotine (+)-di-p-toluoyl tartrate,0,0,1,0.728,0.997
+P334,(+)-Pilocarpine hydrochloride,0,0,0,0.356,0.933
+P335,(+/-)-Muscarine chloride,0,0,-6,0.327,0.904
+P336,(+/-)-Vesamicol hydrochloride,0,0,16,0.047,0.369
+P337,"1,1-Dimethyl-4-phenyl-piperazinium iodide",0,0,0,0.826,0.997
+P338,4-DAMP methiodide,0,0,0,0.926,0.997
+P339,4-Diphenylacetoxy-N-(2-chloroethyl)piperidine hydrochloride,0,0,17,0.236,0.787
+P340,"9-Amino-1,2,3,4-tetrahydroacridine hydrochloride",0,1,-28,0.0,0.004
+P341,Acetyl-beta-methylcholine chloride,0,0,-12,0.075,0.477
+P342,Acetylethylcholine mustard hydrochloride,0,0,11,0.051,0.391
+P343,Acetylthiocholine chloride,0,0,3,0.974,0.997
+P344,AF267B,0,0,-4,0.673,0.997
+P345,alpha-Lobeline hydrochloride,0,0,-10,0.072,0.467
+P346,Aminobenztropine,0,0,-5,0.594,0.997
+P347,Arecaidine propargyl ester hydrobromide,0,0,6,0.934,0.997
+P348,Arecoline hydrobromide,0,0,10,0.575,0.997
+P349,Atropine methyl bromide,0,0,-6,0.519,0.997
+P350,Atropine methyl nitrate,0,0,0,0.788,0.997
+P351,Atropine sulfate,0,0,-1,0.822,0.997
+P352,Benztropine mesylate,0,0,-1,0.759,0.997
+P353,Betaine aldehyde chloride,0,0,-4,0.599,0.997
+P354,Bethanechol chloride,0,0,7,0.367,0.937
+P355,Bromoacetylcholine bromide,0,0,-14,0.107,0.571
+P356,BW 284c51,0,1,-19,0.024,0.235
+P357,Carbachol,0,0,5,0.709,0.997
+P358,Choline bromide,0,0,2,0.866,0.997
+P359,DBO-83,0,0,5,0.687,0.997
+P360,Decamethonium dibromide,0,0,9,0.096,0.555
+P361,Dicyclomine hydrochloride,0,0,10,0.036,0.304
+P362,Dihydro-beta-erythroidine hydrobromide,0,0,13,0.119,0.606
+P363,DL-Homatropine hydrobromide,0,0,-6,0.808,0.997
+P364,Edrophonium chloride,0,0,-9,0.403,0.957
+P365,Gallamine triethiodide,0,0,-4,0.634,0.997
+P366,Hemicholinium-3,0,0,8,0.291,0.862
+P367,Hexahydro-sila-diphenidol,1,0,25,0.007,0.094
+P368,Hexamethonium bromide,0,0,26,0.085,0.524
+P369,Hexamethonium dichloride,0,0,21,0.083,0.511
+P370,Hydroxytacrine maleate,0,0,4,0.471,0.995
+P371,Ipratropium bromide,0,0,16,0.07,0.462
+P372,Ivermectin,0,1,-60,0.0,0.0
+P373,Karakoline,0,0,0,0.984,0.997
+P374,L-Hyoscyamine,0,0,1,0.564,0.997
+P375,Linopirdine,0,0,-8,0.635,0.997
+P376,McN-A-343,0,0,-5,0.907,0.997
+P377,Mecamylamine hydrochloride,0,0,4,0.829,0.997
+P378,Methoctramine tetrahydrochloride,0,0,-1,0.826,0.997
+P379,Methylcarbamylcholine chloride,0,0,-10,0.234,0.787
+P380,MG 624,0,1,-24,0.002,0.039
+P381,"N,N,N-trimethyl-1-(4-trans-stilbenoxy)-2-propylammonium iodide",0,1,-16,0.015,0.174
+P382,Neostigmine bromide,0,0,-11,0.263,0.829
+P383,Orphenadrine hydrochloride,0,0,-3,0.785,0.997
+P384,OXA-22 iodide,0,0,-5,0.588,0.997
+P385,Oxotremorine methiodide,0,0,-9,0.09,0.53
+P386,Oxotremorine sesquifumarate salt,0,0,6,0.996,1.0
+P387,Oxybutynin Chloride,0,0,5,0.503,0.996
+P388,Pancuronium bromide,0,0,8,0.138,0.657
+P389,Pentolinium di[L(+)-tartrate],0,0,2,0.555,0.997
+P390,Pilocarpine nitrate,0,0,-4,0.766,0.997
+P391,Pirenzepine dihydrochloride,0,0,4,0.64,0.997
+P392,PNU-282987,0,0,3,0.922,0.997
+P393,Propantheline bromide,0,0,-3,0.42,0.968
+P394,Propofol,0,0,21,0.271,0.836
+P395,Pyridostigmine bromide,0,0,-8,0.163,0.7
+P396,Succinylcholine chloride,0,0,-10,0.131,0.635
+P397,Telenzepine dihydrochloride,0,0,-6,0.805,0.997
+P398,Tetraethylammonium chloride,0,0,-4,0.351,0.925
+P399,TMPH hydrochloride,0,0,4,0.635,0.997
+P400,Trihexyphenidyl hydrochloride,0,0,7,0.09,0.53
+P401,Tropicamide,0,0,3,0.371,0.939
+P402,WB 64,0,0,13,0.061,0.432
+P403,5-Nitro-2-(3-phenylpropylamino)benzoic acid,0,0,11,0.046,0.365
+P404,N-Phenylanthranilic acid,0,1,-10,0.03,0.269
+P405,R(+)-IAA-94,0,0,-5,0.727,0.997
+P406,8-(4-Chlorophenylthio)-cAMP sodium,0,0,5,0.747,0.997
+P407,8-Bromo-cAMP sodium,0,0,-2,0.511,0.996
+P408,8-Bromo-cGMP sodium,0,0,-3,0.554,0.997
+P409,8-Methoxymethyl-3-isobutyl-1-methylxanthine,0,0,7,0.382,0.946
+P410,9-cyclopentyladenine,0,0,7,0.973,0.997
+P411,BRL 50481,1,0,26,0.036,0.304
+P412,Cilostamide,0,0,10,0.479,0.996
+P413,Cilostazol,0,0,9,0.172,0.717
+P414,Enoximone,0,0,-10,0.585,0.997
+P415,Forskolin,0,0,-8,0.307,0.885
+P416,Ibudilast,0,0,2,1.0,1.0
+P417,Imazodan,0,0,-2,0.975,0.997
+P418,Isoliquiritigenin,0,0,9,0.121,0.61
+P419,Milrinone,0,0,12,0.047,0.368
+P420,Na-p-Tosyl-L-lysine chloromethyl ketone hydrochloride,0,0,-13,0.855,0.997
+P421,NS 2028,0,0,3,0.315,0.897
+P422,ODQ,0,0,3,0.277,0.843
+P423,Olprinone hydrochloride,0,0,1,0.842,0.997
+P424,Papaverine hydrochloride,0,0,6,0.02,0.207
+P425,Pentoxifylline,0,0,-5,0.503,0.996
+P426,Protoporphyrin IX disodium,0,1,-32,0.0,0.0
+P427,Quazinone,0,0,13,0.155,0.684
+P428,Quercetin dihydrate,0,0,0,0.39,0.95
+P429,Ro 20-1724,0,0,4,0.217,0.779
+P430,Rolipram,0,0,-6,0.377,0.945
+P431,SKF 94836,0,0,-1,0.559,0.997
+P432,SQ 22536,0,0,4,0.981,0.997
+P433,T-0156,0,0,4,0.978,0.997
+P434,T-1032,0,0,3,0.835,0.997
+P435,Trequinsin hydrochloride,1,0,14,0.008,0.107
+P436,Vinpocetine,1,0,17,0.018,0.187
+P437,YC-1,0,0,-6,0.519,0.997
+P438,Zaprinast,0,0,-3,0.794,0.997
+P439,Zardaverine,0,0,7,0.124,0.619
+P440,(+/-)-Thalidomide,0,0,6,0.862,0.997
+P441,"2,3-Butanedione",0,0,3,0.92,0.997
+P442,Brefeldin A from Penicillium brefeldianum,0,0,-2,0.938,0.997
+P443,Clodronic acid,0,0,6,0.39,0.95
+P444,Colchicine,0,0,-7,0.561,0.997
+P445,Nocodazole,0,1,-31,0.0,0.0
+P446,Podophyllotoxin,0,0,6,0.726,0.997
+P447,Taxol,0,1,-40,0.0,0.0
+P448,Vinblastine sulfate salt,0,0,6,0.975,0.997
+P449,Vincristine sulfate,1,0,19,0.033,0.285
+P450,Carboplatin,0,0,0,0.662,0.997
+P451,Carmustine,0,0,-11,0.336,0.91
+P452,CB 1954,0,0,-11,0.196,0.754
+P453,Chlorambucil,0,0,11,0.224,0.787
+P454,Chloroquine diphosphate,0,0,-2,0.953,0.997
+P455,Cisplatin,0,0,-5,0.973,0.997
+P456,Cyclophosphamide monohydrate,0,0,0,0.841,0.997
+P457,Nimustine hydrochloride,0,0,-2,0.654,0.997
+P458,Phosphonoacetic acid,0,0,-5,0.346,0.923
+P459,5-azacytidine,0,0,-14,0.12,0.607
+P460,5-Bromo-2'-deoxyuridine,0,0,0,0.933,0.997
+P461,5-fluoro-5'-deoxyuridine,0,0,7,0.588,0.997
+P462,Altretamine,0,0,-14,0.111,0.582
+P463,Ancitabine hydrochloride,0,0,9,0.654,0.997
+P464,Azelaic acid,0,0,-7,0.165,0.705
+P465,Cytosine-1-beta-D-arabinofuranoside hydrochloride,0,0,8,0.214,0.776
+P466,Hydroxyurea,0,0,-1,0.96,0.997
+P467,Idarubicin,0,0,14,0.448,0.985
+P468,Melphalan,0,0,-6,0.438,0.985
+P469,Methotrexate,0,0,-6,0.5,0.996
+P470,Mitoxantrone,0,0,16,0.16,0.697
+P471,Mizoribine,0,0,-1,0.467,0.995
+P472,Amsacrine hydrochloride,0,0,6,0.137,0.654
+P473,O6-benzylguanine,0,0,-9,0.197,0.754
+P474,p-Benzoquinone,0,0,13,0.405,0.959
+P475,(-)-Quinpirole hydrochloride,0,0,2,0.75,0.997
+P476,(-)-Sulpiride,0,0,2,0.723,0.997
+P477,(+)-Bromocriptine methanesulfonate,0,0,15,0.46,0.993
+P478,(+/-)-6-Chloro-PB hydrobromide,0,0,18,0.022,0.22
+P479,(+/-)-7-Hydroxy-DPAT hydrobromide,0,0,10,0.142,0.661
+P480,(+/-)-Butaclamol hydrochloride,0,1,-10,0.017,0.186
+P481,(+/-)-Chloro-APB hydrobromide,0,0,-14,0.075,0.477
+P482,(+/-)-Octoclothepin maleate,1,0,33,0.0,0.0
+P483,"(+/-)-PD 128,907 hydrochloride",0,0,4,0.461,0.993
+P484,(+/-)-PPHT hydrochloride,0,0,-5,0.791,0.997
+P485,(+/-)-Quinpirole dihydrochloride,0,0,0,0.813,0.997
+P486,"(+/-)-SKF 38393, N-allyl-, hydrobromide",0,0,5,0.926,0.997
+P487,(+/-)-SKF-38393 hydrochloride,0,0,5,0.197,0.754
+P488,(+/-)-Sulpiride,0,0,-3,0.784,0.997
+P489,1-(4-Hydroxybenzyl)imidazole-2-thiol,0,0,13,0.174,0.717
+P490,1-Phenyl-3-(2-thiazolyl)-2-thiourea,0,1,-21,0.015,0.172
+P491,"3,4-Dihydroxyphenylacetic acid",0,0,-1,0.821,0.997
+P492,3-Methoxy-4-hydroxyphenethylamine hydrochloride,0,0,-1,0.901,0.997
+P493,3-Phenylpropargylamine hydrochloride,0,0,-1,0.539,0.997
+P494,4-Hydroxy-3-methoxyphenylacetic acid,0,0,9,0.4,0.957
+P495,4-Hydroxyphenethylamine hydrochloride,0,0,2,0.883,0.997
+P496,4-Methoxy-3-hydroxyphenethylamine hydrochloride,0,0,14,0.385,0.948
+P497,"6,7-ADTN hydrobromide",0,0,12,0.284,0.857
+P498,A-77636 hydrochloride,0,0,1,0.984,0.997
+P499,Amantadine hydrochloride,0,0,-1,0.809,0.997
+P500,Apomorphine hydrochloride hemihydrate,0,0,-2,0.907,0.997
+P501,BP 897,0,0,3,0.061,0.432
+P502,BTCP hydrochloride,1,0,22,0.0,0.002
+P503,Bupropion hydrochloride,0,0,7,0.224,0.787
+P504,Chlorpromazine hydrochloride,0,1,-34,0.0,0.0
+P505,Chlorprothixene hydrochloride,1,0,50,0.0,0.0
+P506,cis(+/-)-8-OH-PBZI hydrobromide,0,0,1,0.64,0.997
+P507,cis-(Z)-Flupenthixol dihydrochloride,1,0,48,0.0,0.001
+P508,Clozapine,0,0,19,0.136,0.65
+P509,Cortexolone maleate,1,0,16,0.0,0.0
+P510,Dihydrexidine hydrochloride,0,0,12,0.482,0.996
+P511,Dihydroergocristine methanesulfonate,1,0,40,0.0,0.001
+P512,Dipropyldopamine hydrobromide,0,0,-13,0.225,0.787
+P513,Domperidone,0,0,6,0.142,0.661
+P514,Dopamine hydrochloride,0,0,5,0.626,0.997
+P515,Droperidol,0,0,8,0.173,0.717
+P516,Fenoldopam bromide,0,0,7,0.768,0.997
+P517,Fluphenazine dihydrochloride,0,0,16,0.371,0.939
+P518,Fluspirilene,0,1,-44,0.0,0.0
+P519,Fusaric acid,0,0,-7,0.196,0.754
+P520,GBR-12909 dihydrochloride,0,0,13,0.07,0.462
+P521,GBR-12935 dihydrochloride,0,0,21,0.006,0.088
+P522,GYKI 52895,0,0,7,0.299,0.871
+P523,Haloperidol,0,0,-8,0.289,0.861
+P524,Indatraline hydrochloride,0,0,-4,0.322,0.904
+P525,JHW 007 hydrochloride,0,1,-25,0.0,0.002
+P526,JL-18,0,0,6,0.204,0.76
+P527,"L-3,4-Dihydroxyphenylalanine",0,0,8,0.52,0.997
+P528,"L-3,4-Dihydroxyphenylalanine methyl ester hydrochloride",0,0,0,0.967,0.997
+P529,"L-741,626",0,1,-31,0.001,0.014
+P530,"L-745,870 hydrochloride",0,1,-25,0.01,0.128
+P531,"L-750,667 trihydrochloride",0,1,-43,0.0,0.0
+P532,LE 300,0,0,-6,0.657,0.997
+P533,Loxapine succinate,1,0,23,0.001,0.015
+P534,Mesulergine hydrochloride,0,0,-1,0.519,0.997
+P535,Methylergonovine maleate,1,0,26,0.01,0.128
+P536,Metoclopramide hydrochloride,0,0,21,0.07,0.462
+P537,Molindone hydrochloride,0,0,4,0.396,0.953
+P538,N-(2-[4-(4-Chlorophenyl)piperazin-1-yl]ethyl)-3-methoxybenzamide,1,0,29,0.001,0.012
+P539,N-Acetyldopamine monohydrate,0,0,6,0.802,0.997
+P540,N-Methyldopamine hydrochloride,0,0,-2,0.954,0.997
+P541,Nomifensine maleate,0,0,-9,0.154,0.681
+P542,"PD 168,077 maleate",0,0,11,0.023,0.228
+P543,Pergolide methanesulfonate,1,0,32,0.0,0.0
+P544,Perphenazine,0,0,-8,0.123,0.617
+P545,Pimozide,0,1,-32,0.0,0.0
+P546,Piribedil maleate,0,0,1,0.819,0.997
+P547,Prochlorperazine dimaleate,0,0,2,0.403,0.957
+P548,Promazine hydrochloride,0,1,-14,0.01,0.132
+P549,Propionylpromazine hydrochloride,1,0,24,0.0,0.003
+P550,Quinelorane dihydrochloride,0,0,5,0.504,0.996
+P551,"R(-)-2,10,11-Trihydroxyaporphine hybrobromide",0,0,15,0.005,0.068
+P552,"R(-)-2,10,11-Trihydroxy-N-propylnoraporphine hydrobromide",0,0,20,0.062,0.433
+P553,R(-)-Apocodeine hydrochloride,0,0,25,0.017,0.187
+P554,R(-)-N-Allylnorapomorphine hydrobromide,0,0,2,0.513,0.996
+P555,R(-)-Propylnorapomorphine hydrochloride,0,0,17,0.002,0.032
+P556,R(-)-SCH-12679 maleate,0,0,-1,0.559,0.997
+P557,R(+)-3PPP hydrochloride,0,0,5,0.665,0.997
+P558,R(+)-6-Bromo-APB hydrobromide,0,0,6,0.808,0.997
+P559,R-(+)-7-Hydroxy-DPAT hydrobromide,0,0,3,0.82,0.997
+P560,R(+)-SCH-23390 hydrochloride,0,0,-1,0.608,0.997
+P561,R(+)-Terguride,0,0,18,0.025,0.239
+P562,Risperidone,0,0,14,0.1,0.56
+P563,Ropinirole hydrochloride,0,0,2,0.775,0.997
+P564,S(-)-3PPP hydrochloride,0,0,3,0.901,0.997
+P565,S(-)-DS 121 hydrochloride,0,0,-1,0.94,0.997
+P566,S-(-)-Eticlopride hydrochloride,0,0,14,0.124,0.619
+P567,"S(+)-PD 128,907 hydrochloride",0,0,5,0.609,0.997
+P568,S(+)-Raclopride L-tartrate,0,0,-4,0.652,0.997
+P569,SKF 75670 hydrobromide,0,0,2,0.673,0.997
+P570,SKF 83565 hydrobromide,0,0,-2,0.511,0.996
+P571,SKF 83959 hydrobromide,0,0,-9,0.274,0.842
+P572,SKF 89626,0,0,-7,0.817,0.997
+P573,Spiperone hydrochloride,0,0,6,0.235,0.787
+P574,Thioridazine hydrochloride,1,0,34,0.0,0.0
+P575,Thiothixene hydrochloride,0,0,5,0.465,0.995
+P576,Tiapride hydrochloride,0,0,-3,0.688,0.997
+P577,Trifluoperazine dihydrochloride,0,0,-8,0.225,0.787
+P578,Trifluperidol hydrochloride,0,0,-16,0.088,0.53
+P579,Triflupromazine hydrochloride,0,1,-34,0.0,0.0
+P580,U-101958 maleate,0,0,4,0.413,0.966
+P581,U-99194A maleate,0,0,16,0.003,0.044
+P582,(-)-Perillic acid,0,0,-6,0.55,0.997
+P583,Farnesylthiosalicylic acid,0,0,-17,0.172,0.717
+P584,SCH-202676 hydrobromide,0,0,-6,0.351,0.925
+P585,"(-)-Bicuculline methbromide, 1(S), 9(R)",0,0,0,0.657,0.997
+P586,(+)-Hydrastine,0,0,11,0.205,0.76
+P587,(+/-)-Baclofen,0,0,1,0.934,0.997
+P588,(+/-)-gamma-Vinyl GABA,0,0,-4,0.753,0.997
+P589,(+/-)-Nipecotic acid,0,0,1,0.594,0.997
+P590,(E)-4-amino-2-butenoic acid,0,0,7,0.385,0.948
+P591,2-Hydroxysaclofen,0,0,0,0.719,0.997
+P592,"3-alpha,21-Dihydroxy-5-alpha-pregnan-20-one",0,0,2,0.444,0.985
+P593,3-Amino-1-propanesulfonic acid sodium,0,0,8,0.33,0.904
+P594,3-Aminopropylphosphonic acid,0,0,0,0.694,0.997
+P595,"5alpha-Pregnan-3alpha-ol-11,20-dione",0,0,4,0.735,0.997
+P596,5alpha-Pregnan-3alpha-ol-20-one,0,0,20,0.047,0.368
+P597,5-Aminovaleric acid hydrochloride,0,0,-12,0.097,0.56
+P598,CGP-13501,0,0,-3,0.579,0.997
+P599,CGP-7930,0,0,5,0.303,0.88
+P600,cis-4-Aminocrotonic acid,0,0,2,0.962,0.997
+P601,Dehydroisoandrosterone 3-sulfate sodium,0,0,8,0.234,0.787
+P602,GABA,0,0,-3,0.614,0.997
+P603,Gabaculine hydrochloride,0,0,5,0.984,0.997
+P604,gamma-Acetylinic GABA,0,0,4,0.709,0.997
+P605,Guvacine hydrochloride,0,0,7,0.506,0.996
+P606,Imidazole-4-acetic acid hydrochloride,0,0,7,0.566,0.997
+P607,Isoguvacine hydrochloride,0,0,1,0.99,0.999
+P608,Isonipecotic acid,0,0,-4,0.736,0.997
+P609,Muscimol hydrobromide,0,0,-2,0.874,0.997
+P610,NCS-356,0,0,-2,0.588,0.997
+P611,NCS-382,0,0,2,0.513,0.996
+P612,N-Methyl-beta-carboline-3-carboxamide,0,0,-6,0.528,0.997
+P613,NO-711 hydrochloride,0,0,4,0.571,0.997
+P614,Phaclofen,0,0,6,0.22,0.785
+P615,Picrotoxin,0,0,-1,0.624,0.997
+P616,Piperidine-4-sulphonic acid,0,0,-2,0.995,1.0
+P617,PK 11195,0,0,5,0.229,0.787
+P618,Pregnenolone sulfate sodium,0,0,5,0.105,0.563
+P619,SB 205384,0,0,-11,0.129,0.63
+P620,SKF 89976A hydrochloride,0,0,-9,0.196,0.754
+P621,SKF 97541 hydrochloride,0,0,-1,0.898,0.997
+P622,SR-95531,0,0,-7,0.256,0.82
+P623,THIP hydrochloride,0,0,-3,0.615,0.997
+P624,TPMPA,0,0,-2,0.749,0.997
+P625,Xli 093 hydrate,0,0,6,0.617,0.997
+P626,(-)-MK-801 hydrogen maleate,0,0,3,0.328,0.904
+P627,(+)-MK-801 hydrogen maleate,0,0,-5,0.482,0.996
+P628,(+)-Quisqualic acid,0,0,7,0.6,0.997
+P629,(+/-)-2-Amino-3-phosphonopropionic acid,0,0,10,0.259,0.824
+P630,(+/-)-2-Amino-4-phosphonobutyric acid,0,0,-7,0.292,0.864
+P631,(+/-)-2-Amino-5-phosphonopentanoic acid,0,0,2,0.887,0.997
+P632,(+/-)-2-Amino-7-phosphonoheptanoic acid,0,0,-5,0.425,0.973
+P633,(+/-)-alpha-Methyl-4-carboxyphenylglycine,0,0,12,0.394,0.951
+P634,(+/-)-AMPA hydrobromide,0,0,1,0.945,0.997
+P635,"(+/-)-cis-Piperidine-2,3-dicarboxylic acid",0,0,5,0.168,0.71
+P636,(+/-)-CPP,0,0,-8,0.615,0.997
+P637,(+/-)-HA-966,0,0,-10,0.259,0.824
+P638,(+/-)-Ibotenic acid,0,0,7,0.189,0.743
+P639,"(2S,1'S,2'S)-2-(carboxycyclopropyl)glycine",0,0,3,0.802,0.997
+P640,"(S)-3,5-Dihydroxyphenylglycine",0,0,-6,0.911,0.997
+P641,(S)-MAP4 hydrochloride,0,0,2,0.905,0.997
+P642,"1,10-Diaminodecane",0,0,-6,0.665,0.997
+P643,1-Aminocyclopropanecarboxylic acid hydrochloride,0,0,-2,0.77,0.997
+P645,3-Methoxy-morphanin hydrochloride,0,0,1,0.728,0.997
+P646,"5,7-Dichlorokynurenic acid",0,0,3,0.83,0.997
+P647,5-Fluoroindole-2-carboxylic acid,0,0,3,0.818,0.997
+P649,6-Methyl-2-(phenylethynyl)pyridine hydrochloride,0,1,-14,0.035,0.297
+P650,7-Chlorokynurenic acid,0,0,-3,0.613,0.997
+P651,AIDA,0,0,-2,0.665,0.997
+P652,AMN082,1,0,16,0.0,0.006
+P653,Aniracetam,0,0,0,0.893,0.997
+P654,Arcaine sulfate,0,0,-2,0.973,0.997
+P655,ATPA,0,0,-5,0.212,0.776
+P656,ATPO,0,0,-4,0.671,0.997
+P657,Chelidamic acid,0,0,5,0.481,0.996
+P658,"cis-Azetidine-2,4-dicarboxylic acid",0,0,-1,0.711,0.997
+P659,CNQX disodium,0,0,0,0.346,0.923
+P660,CNS-1102,0,0,7,0.099,0.56
+P661,CPCCOEt,0,0,7,0.368,0.937
+P662,CR 2249,0,0,1,0.635,0.997
+P663,CX 546,0,0,-1,0.819,0.997
+P664,Cyclothiazide,0,0,14,0.196,0.754
+P665,Cystamine dihydrochloride,0,0,-5,0.555,0.997
+P666,D(-)-2-Amino-7-phosphonoheptanoic acid,0,0,-3,0.495,0.996
+P667,D-Cycloserine,0,0,-4,0.829,0.997
+P668,Dextromethorphan hydrobromide monohydrate,0,0,15,0.33,0.904
+P669,Dextrorphan D-tartrate,0,0,-3,0.723,0.997
+P670,DFB,0,0,-1,0.812,0.997
+P671,Dihydrokainic acid,0,0,3,0.744,0.997
+P672,DL-threo-beta-hydroxyaspartic acid,0,0,-4,0.809,0.997
+P673,DNQX,0,0,4,0.572,0.997
+P674,D-Serine,0,0,0,0.929,0.997
+P675,Eliprodil,1,0,17,0.07,0.462
+P676,Felbamate,0,0,2,0.879,0.997
+P677,Flupirtine maleate,0,0,5,0.444,0.985
+P678,gamma-D-Glutamylaminomethylsulfonic acid,0,0,11,0.242,0.797
+P679,GYKI 52466 hydrochloride,0,0,12,0.363,0.937
+P680,IEM-1460,0,0,9,0.373,0.94
+P681,Ifenprodil tartrate,0,0,3,0.511,0.996
+P682,Kainic acid,0,0,-3,0.976,0.997
+P683,Kynurenic acid,0,0,-7,0.451,0.988
+P684,L-2-aminoadipic acid,0,0,-4,0.511,0.996
+P685,"L-701,324",0,0,3,0.591,0.997
+P686,L-Aspartic acid,0,0,1,0.916,0.997
+P687,L-Cysteinesulfinic Acid,0,0,-5,0.696,0.997
+P688,L-Glutamic acid hydrochloride,0,0,-5,0.437,0.985
+P689,"L-Glutamic acid, N-phthaloyl-",0,0,-2,0.912,0.997
+P690,L-Glutamine,0,0,-3,0.77,0.997
+P691,L-Methionine sulfoximine,0,0,3,0.884,0.997
+P692,"MDL 105,519",0,0,-4,0.57,0.997
+P693,"MDL 26,630 trihydrochloride",0,0,5,0.291,0.862
+P694,Memantine hydrochloride,0,0,-5,0.82,0.997
+P695,"N-(3,3-Diphenylpropyl)glycinamide",0,0,-1,0.864,0.997
+P696,N-Acetyl-L-Cysteine,0,0,0,0.798,0.997
+P697,NBQX disodium,0,0,1,0.362,0.937
+P698,N-Methyl-D-aspartic acid,0,0,1,0.35,0.925
+P699,NS 521 oxalate,0,0,13,0.013,0.165
+P700,O-Phospho-L-serine,0,0,-8,0.089,0.53
+P701,Pentamidine isethionate,0,0,-1,0.872,0.997
+P702,Phthalamoyl-L-glutamic acid trisodium,0,0,1,0.889,0.997
+P703,Piracetam,0,0,6,0.709,0.997
+P704,Putrescine dihydrochloride,0,0,5,0.365,0.937
+P705,Quinolinic acid,0,0,14,0.238,0.788
+P706,Riluzole,0,1,-22,0.001,0.011
+P707,Ro 25-6981 hydrochloride,0,0,-3,0.56,0.997
+P708,Ro 8-4304,0,0,-3,0.532,0.997
+P709,S(-)-Willardiine,0,0,10,0.549,0.997
+P710,SIB 1757,0,0,9,0.541,0.997
+P711,SIB 1893,0,0,1,0.948,0.997
+P712,Spermidine trihydrochloride,0,0,-3,0.965,0.997
+P713,Spermine tetrahydrochloride,0,0,-6,0.339,0.915
+P714,trans-(+/-)-ACPD,0,0,1,0.926,0.997
+P715,"trans-Azetidine-2,4-dicarboxylic acid",0,0,4,0.956,0.997
+P716,Phenylbenzene-omega-phosphono-alpha-amino acid,0,0,-4,0.711,0.997
+P717,Taurine,0,0,0,0.997,1.0
+P718,(+)-Brompheniramine maleate,0,0,-3,0.875,0.997
+P719,(+)-Chlorpheniramine maleate,0,0,8,0.555,0.997
+P720,(+/-)-Brompheniramine maleate,0,0,4,0.612,0.997
+P721,(+/-)-Chlorpheniramine maleate,0,0,2,0.893,0.997
+P722,1-Methylhistamine dihydrochloride,0,0,-1,0.885,0.997
+P723,3-(1H-Imidazol-4-yl)propyl di(p-fluorophenyl)methyl ether hydrochloride,0,1,-22,0.0,0.001
+P724,4-Imidazoleacrylic acid,0,0,-2,0.94,0.997
+P725,4-Imidazolemethanol hydrochloride,0,0,21,0.119,0.606
+P726,Cimetidine,0,0,3,0.985,0.997
+P727,Clemastine fumarate,0,1,-19,0.002,0.035
+P728,Clemizole hydrochloride,0,0,10,0.544,0.997
+P729,Diphenhydramine hydrochloride,0,0,11,0.185,0.74
+P730,Doxylamine succinate,0,0,4,0.703,0.997
+P731,Famotidine,0,0,9,0.633,0.997
+P732,Fexofenadine hydrochloride,0,0,-2,0.936,0.997
+P733,Histamine dihydrochloride,0,0,2,0.509,0.996
+P734,"Histamine, R(-)-alpha-methyl-, dihydrochloride",0,0,9,0.626,0.997
+P735,Imetit dihydrobromide,0,0,0,0.644,0.997
+P736,Ketotifen fumarate,0,0,1,0.553,0.997
+P737,L-Histidine hydrochloride,0,0,-4,0.771,0.997
+P738,Loratadine,1,0,23,0.013,0.159
+P739,Methapyrilene hydrochloride,0,0,12,0.282,0.854
+P740,Oxatomide,1,0,31,0.0,0.001
+P741,Pheniramine maleate,0,0,0,0.44,0.985
+P742,Promethazine hydrochloride,1,0,22,0.026,0.245
+P743,Pyrilamine maleate,0,0,1,0.665,0.997
+P744,Ranitidine hydrochloride,0,0,-5,0.511,0.996
+P745,SKF 91488 dihydrochloride,0,0,1,0.425,0.973
+P746,SKF 95282 dimaleate,0,0,10,0.059,0.426
+P747,Terfenadine,0,0,43,0.0,0.0
+P748,Thioperamide maleate,0,0,3,0.907,0.997
+P749,Triprolidine hydrochloride,0,0,2,0.684,0.997
+P750,"(R,R)-cis-Diethyl tetrahydro-2,8-chrysenediol",1,0,13,0.082,0.505
+P752,"1,3,5-tris(4-hydroxyphenyl)-4-propyl-1H-pyrazole",0,0,-3,0.365,0.937
+P753,17alpha-hydroxyprogesterone,0,0,0,0.829,0.997
+P754,2-methoxyestradiol,0,0,-7,0.825,0.997
+P755,"4-Androsten-4-ol-3,17-dione",0,0,8,0.156,0.685
+P756,AC-93253 iodide,0,1,-72,0.0,0.0
+P757,Acetohexamide,0,0,0,0.73,0.997
+P758,Androsterone,0,0,1,0.816,0.997
+P759,Beclomethasone,0,0,-4,0.567,0.997
+P760,beta-Estradiol,1,0,19,0.07,0.462
+P761,Betamethasone,0,0,16,0.108,0.571
+P762,Budesonide,0,0,-8,0.998,1.0
+P763,Chlorpropamide,0,0,6,0.472,0.995
+P764,Corticosterone,0,0,-2,0.697,0.997
+P765,Cortisone,0,0,-2,0.884,0.997
+P766,Cortisone 21-acetate,0,0,-1,0.883,0.997
+P767,Cyproterone acetate,1,0,26,0.002,0.027
+P768,Danazol,1,0,6,0.061,0.432
+P769,Estrone,0,0,-2,0.978,0.997
+P770,Finasteride,0,0,-7,0.721,0.997
+P771,Flutamide,0,0,-19,0.079,0.496
+P772,Fulvestrant,0,0,-10,0.141,0.661
+P773,Hydrocortisone,0,0,9,0.417,0.968
+P774,Hydrocortisone 21-hemisuccinate sodium,0,0,2,0.631,0.997
+P775,Mifepristone,0,0,-5,0.871,0.997
+P776,Nilutamide,0,0,-7,0.861,0.997
+P777,PQ401,0,1,-24,0.0,0.0
+P778,Progesterone,0,1,-14,0.008,0.107
+P779,Raloxifene hydrochloride,0,0,13,0.003,0.042
+P780,Spironolactone,0,0,-3,0.758,0.997
+P781,Tolazamide,0,0,3,0.781,0.997
+P782,Tolbutamide,0,0,6,0.432,0.979
+P783,trans-Dehydroandrosterone,0,0,5,0.609,0.997
+P784,Triamcinolone,0,0,3,0.407,0.963
+P785,Agmatine sulfate,0,0,-1,0.567,0.997
+P786,Antozoline hydrochloride,0,0,-1,0.534,0.997
+P787,Benazoline oxalate,0,0,3,0.505,0.996
+P788,BU224 hydrochloride,0,0,-4,0.672,0.997
+P789,BU99006,0,0,9,0.285,0.857
+P790,Efaroxan hydrochloride,0,0,6,0.737,0.997
+P791,Harmane,0,0,21,0.01,0.128
+P792,Idazoxan hydrochloride,0,0,-5,0.455,0.99
+P793,Metrazoline oxalate,0,0,0,0.847,0.997
+P795,(E)-5-(2-Bromovinyl)-2'-deoxyuridine,0,0,-10,0.061,0.432
+P796,"2',3'-didehydro-3'-deoxythymidine",0,0,3,0.744,0.997
+P797,"2',3'-dideoxycytidine",0,0,10,0.223,0.787
+P798,3'-Azido-3'-deoxythymidine,0,0,8,0.112,0.582
+P799,3-deazaadenosine,0,0,3,0.677,0.997
+P800,6-Aminohexanoic acid,0,0,-8,0.457,0.99
+P801,Acyclovir,0,0,-9,0.162,0.7
+P802,AFMK,0,0,-7,0.145,0.661
+P803,Amiprilose hydrochloride,0,0,-6,0.171,0.717
+P804,CV-3988,0,0,9,0.042,0.341
+P805,Leflunomide,0,0,-7,0.838,0.997
+P806,Pirfenidone,0,0,2,0.716,0.997
+P807,Calcimycin,0,0,7,0.56,0.997
+P808,Calmidazolium chloride,0,1,-21,0.015,0.174
+P809,Dantrolene sodium,0,0,5,0.476,0.996
+P810,Thapsigargin,0,0,15,0.551,0.997
+P811,Thio-NADP sodium,0,0,-2,0.793,0.997
+P812,TMB-8 hydrochloride,0,0,-3,0.89,0.997
+P813,W-7 hydrochloride,0,0,-15,0.221,0.786
+P814,SCH-28080,0,0,-16,0.252,0.817
+P815,"3',4'-Dichlorobenzamil",0,0,-25,0.228,0.787
+P816,"5-(N,N-Dimethyl)amiloride hydrochloride",0,0,-11,0.147,0.665
+P817,"5-(N,N-hexamethylene)amiloride",0,0,3,0.273,0.841
+P818,5-(N-Ethyl-N-isopropyl)amiloride,0,0,-7,0.323,0.904
+P819,5-(N-Methyl-N-isobutyl)amiloride,0,0,-4,0.957,0.997
+P820,Benzamil hydrochloride,0,0,-8,0.663,0.997
+P821,Bumetanide,0,0,-6,0.763,0.997
+P822,Dihydroouabain,0,0,-3,0.896,0.997
+P823,Flunarizine dihydrochloride,0,1,-27,0.001,0.012
+P824,Furosemide,0,0,-2,0.926,0.997
+P825,Lansoprazole,0,0,10,0.184,0.737
+P826,Ouabain,0,0,-1,0.433,0.98
+P827,R(+)-Butylindazone,0,0,-1,0.601,0.997
+P828,Ruthenium red,0,0,-6,0.584,0.997
+P829,Sanguinarine chloride,0,1,-35,0.0,0.0
+P830,"2,3-Butanedione monoxime",0,0,8,0.562,0.997
+P831,4-Aminopyridine,0,0,8,0.299,0.871
+P832,5-hydroxydecanoic acid sodium,0,0,0,0.891,0.997
+P833,Alinidine,0,0,6,0.906,0.997
+P834,CBIQ,0,1,-77,0.0,0.0
+P835,Cibenzoline succinate,0,0,5,0.333,0.908
+P836,Clotrimazole,0,1,-32,0.003,0.044
+P837,DCEBIO,0,0,-4,0.423,0.972
+P838,Dequalinium dichloride,0,1,-52,0.0,0.0
+P839,Diazoxide,0,0,11,0.098,0.56
+P840,Disopyramide phosphate,0,0,-13,0.651,0.997
+P841,Glibenclamide,0,0,4,0.793,0.997
+P842,Glipizide,0,0,10,0.758,0.997
+P843,IMID-4F hydrochloride,0,0,15,0.331,0.904
+P844,Minoxidil,0,0,2,0.644,0.997
+P845,NS-1619,0,1,-16,0.025,0.239
+P846,Pinacidil,0,0,-9,0.479,0.996
+P848,Propafenone hydrochloride,0,0,-7,0.53,0.997
+P849,Psora-4,1,0,26,0.0,0.002
+P850,Quinidine sulfate,1,0,18,0.053,0.394
+P851,Quinine sulfate,0,0,-5,0.662,0.997
+P852,Rutaecarpine,0,0,-3,0.703,0.997
+P853,AA-861,0,0,-9,0.289,0.861
+P854,BWB70C,0,1,-12,0.014,0.168
+P855,Ebselen,0,0,2,0.75,0.997
+P856,Hydroquinone,0,0,14,0.279,0.848
+P857,MK-886,0,0,4,0.783,0.997
+P858,Nordihydroguaiaretic acid from Larrea divaricata (creosote bush),0,0,-1,0.91,0.997
+P859,REV 5901,0,1,-31,0.0,0.002
+P860,SR 2640,0,0,-4,0.682,0.997
+P861,Tranilast,0,0,-6,0.255,0.82
+P862,U-75302,0,0,4,0.637,0.997
+P863,(Z)-Gugglesterone,0,0,9,0.166,0.705
+P864,"7,7-Dimethyl-(5Z,8Z)-eicosadienoic acid",0,0,0,0.894,0.997
+P865,Bromoenol lactone,0,0,21,0.014,0.168
+P866,Citicoline sodium,0,0,10,0.146,0.662
+P867,Clofibrate,0,0,-5,0.526,0.997
+P868,D-609 potassium,0,0,-4,0.6,0.997
+P869,ET-18-OCH3,0,0,-15,0.21,0.773
+P870,"L-165,041",0,0,21,0.254,0.82
+P871,Ranolazine dihydrochloride,0,0,-7,0.328,0.904
+P872,Sandoz 58-035,0,0,-10,0.412,0.966
+P873,U-73122,0,0,-1,0.978,0.997
+P874,6-Hydroxymelatonin,0,0,-1,0.598,0.997
+P875,IIK7,0,0,5,0.392,0.951
+P876,K 185,0,0,5,0.028,0.255
+P877,Melatonin,0,0,-6,0.151,0.678
+P878,N-Acetyl-5-hydroxytryptamine,0,0,1,0.998,1.0
+P879,N-Acetyltryptamine,0,0,-2,0.987,0.998
+P882,1-Aminobenzotriazole,0,0,-1,0.472,0.995
+P883,1-benzoyl-5-methoxy-2-methylindole-3-acetic acid,0,0,-11,0.216,0.776
+P884,3-Aminopropionitrile fumarate,0,0,-8,0.227,0.787
+P885,"DL-Buthionine-[S,R]-sulfoximine",0,0,-1,0.8,0.997
+P886,Ketoconazole,0,0,2,0.17,0.715
+P887,L-Buthionine-sulfoximine,0,0,8,0.386,0.948
+P888,S-(p-Azidophenacyl)glutathione,0,0,-7,0.234,0.787
+P889,SKF-525A hydrochloride,0,0,0,0.943,0.997
+P890,Sodium Taurocholate,0,0,0,0.919,0.997
+P891,Sulfaphenazole,0,0,-3,0.495,0.996
+P892,Amiloride hydrochloride,0,1,-16,0.043,0.351
+P893,Disopyramide,0,0,8,0.147,0.664
+P894,Flecainide acetate,0,0,4,0.902,0.997
+P895,Lidocaine hydrochloride,0,0,7,0.631,0.997
+P896,Lidocaine N-ethyl bromide quaternary salt,0,0,2,0.869,0.997
+P897,Lidocaine N-methyl hydrochloride,0,0,2,0.971,0.997
+P898,Metolazone,0,0,6,0.33,0.904
+P899,Mexiletene hydrochloride,0,0,-5,0.535,0.997
+P900,N-Acetylprocainamide hydrochloride,0,0,2,0.744,0.997
+P901,N-Bromoacetamide,0,0,-3,0.972,0.997
+P902,Phenamil methanesulfonate,0,0,-12,0.173,0.717
+P903,Prilocaine hydrochloride,0,0,8,0.244,0.801
+P904,Procainamide hydrochloride,0,0,3,0.895,0.997
+P905,Procaine hydrochloride,0,0,8,0.497,0.996
+P906,R(-)-Me5,0,0,8,0.32,0.902
+P907,Tetracaine hydrochloride,0,0,-2,0.922,0.997
+P908,Tocainide hydrochloride,0,0,9,0.144,0.661
+P909,Triamterene,0,0,-2,0.372,0.94
+P910,BF-170 hydrochloride,0,1,-21,0.0,0.007
+P911,Ro 90-7501,0,0,18,0.005,0.075
+P912,"(-)-cis-(1S,2R)-U-50488 tartrate",0,0,9,0.365,0.937
+P913,"(+/-)-2,3-Dichloro-alpha-methylbenzylamine hydrochloride",0,0,3,0.522,0.997
+P914,"(+/-)-3-(3,4-dihydroxyphenyl)-2-methyl-DL-alanine",0,0,13,0.202,0.758
+P915,(+/-)-p-Chlorophenylalanine,0,0,12,0.522,0.997
+P916,"(6R)-5,6,7,8-Tetrahydro-L-biopterin hydrochloride",0,0,4,0.418,0.968
+P917,1-Amino-1-cyclohexanecarboxylic acid hydrochloride,0,0,-3,0.794,0.997
+P918,2-Cyclooctyl-2-hydroxyethylamine hydrochloride,0,0,-2,0.943,0.997
+P919,"3,5-Dinitrocatechol",0,0,-1,0.573,0.997
+P920,3-Iodo-L-tyrosine,0,0,0,0.82,0.997
+P921,"6-Methoxy-1,2,3,4-tetrahydro-9H-pyrido[3,4b] indole",0,0,6,0.529,0.997
+P922,alpha-Methyl-DL-tyrosine methyl ester hydrochloride,0,0,2,0.8,0.997
+P923,BRL 52537 hydrochloride,0,0,3,0.303,0.88
+P924,Captopril,0,0,3,0.939,0.997
+P925,Carisoprodol,0,0,11,0.447,0.985
+P926,Chlormezanone,0,0,-5,0.401,0.957
+P927,Clorgyline hydrochloride,0,0,-2,0.485,0.996
+P928,Debrisoquin sulfate,0,0,-4,0.798,0.997
+P929,DL-alpha-Methyl-p-tyrosine,0,0,-14,0.135,0.648
+P930,DL-p-Chlorophenylalanine methyl ester hydrochloride,0,0,1,0.814,0.997
+P931,DL-Thiorphan,0,0,8,0.329,0.904
+P932,Hydralazine hydrochloride,0,0,15,0.288,0.861
+P933,Hydroxylamine hydrochloride,0,0,9,0.38,0.946
+P934,Icilin,0,0,-5,0.581,0.997
+P935,Iofetamine hydrochloride,0,0,10,0.363,0.937
+P936,Iproniazid phosphate,0,0,-4,0.603,0.997
+P937,"L-162,313",0,0,13,0.021,0.212
+P938,"L-368,899",0,0,-1,0.792,0.997
+P939,L-alpha-Methyl-p-tyrosine,0,0,-1,0.23,0.787
+P940,Lithium Chloride,0,0,5,0.766,0.997
+P941,NBI 27914,0,0,23,0.048,0.374
+P942,Nialamide,0,0,7,0.411,0.966
+P943,N-Oleoyldopamine,0,0,-3,0.9,0.997
+P944,N-Succinyl-L-proline,0,0,0,0.859,0.997
+P945,Org 24598 lithium salt,0,0,-3,0.932,0.997
+P946,Pargyline hydrochloride,0,0,-5,0.36,0.937
+P947,Pentylenetetrazole,0,0,-6,0.245,0.801
+P948,p-Fluoro-L-phenylalanine,0,0,0,0.906,0.997
+P949,Phenelzine sulfate,0,0,7,0.492,0.996
+P950,Quinacrine dihydrochloride,0,0,-8,0.993,1.0
+P951,R-(-)-Deprenyl hydrochloride,0,0,3,0.326,0.904
+P952,R-(-)-Desmethyldeprenyl hydrochloride,0,0,9,0.216,0.776
+P953,Ro 16-6491 hydrochloride,0,0,-2,0.709,0.997
+P954,Ro 41-0960,0,0,3,0.237,0.787
+P955,Ro 41-1049 hydrochloride,0,0,-8,0.386,0.948
+P956,S-(+)-PD 123177 trifluoroacetate salt hydrate,0,0,2,0.994,1.0
+P957,SB 218795,0,0,-3,0.688,0.997
+P958,Semicarbazide hydrochloride,0,0,3,0.942,0.997
+P959,Tranylcypromine hydrochloride,0,0,-2,0.779,0.997
+P960,(+/-)-AMT hydrochloride,0,0,1,0.717,0.997
+P961,"1,3-PBIT dihydrobromide",0,0,5,0.398,0.955
+P962,"1,4-PBIT dihydrobromide",0,0,-9,0.753,0.997
+P963,1-[2-(Trifluoromethyl)phenyl]imidazole,0,0,2,0.75,0.997
+P964,1400W dihydrochloride,0,0,5,0.945,0.997
+P965,2-(2-Aminoethyl)isothiourea dihydrobromide,0,0,-6,0.609,0.997
+P966,3-Bromo-7-nitroindazole,0,0,-5,0.617,0.997
+P967,3-Morpholinosydnonimine hydrochloride,0,0,3,0.58,0.997
+P968,4-Phenyl-3-furoxancarbonitrile,1,0,24,0.005,0.068
+P969,7-Nitroindazole,0,0,-1,0.787,0.997
+P970,alpha-Guanidinoglutaric acid,0,0,2,0.93,0.997
+P971,Aminoguanidine hemisulfate,0,0,4,0.711,0.997
+P972,Aminoguanidine hydrochloride,0,0,2,0.708,0.997
+P973,Ammonium pyrrolidinedithiocarbamate,0,1,-19,0.001,0.02
+P974,Chlorzoxazone,0,0,-10,0.068,0.462
+P975,Diphenyleneiodonium chloride,0,1,-46,0.0,0.0
+P976,L-Arginine,0,0,1,0.308,0.885
+P977,L-Canavanine sulfate,0,0,6,0.51,0.996
+P978,L-N6-(1-Iminoethyl)lysine hydrochloride,0,0,7,0.588,0.997
+P979,Molsidomine,0,0,1,0.542,0.997
+P980,"N^G,N^G-Dimethylarginine hydrochloride",0,0,7,0.219,0.785
+P981,NADPH tetrasodium,0,0,-5,0.965,0.997
+P982,NG-Hydroxy-L-arginine acetate,0,0,18,0.193,0.754
+P983,NG-Monomethyl-L-arginine acetate,0,0,1,0.536,0.997
+P984,NG-Nitro-L-arginine,0,0,-4,0.732,0.997
+P985,NG-Nitro-L-arginine methyl ester hydrochloride,0,0,-2,0.417,0.968
+P986,Sepiapterin,0,0,-1,0.73,0.997
+P987,S-Ethylisothiourea hydrobromide,0,0,-13,0.126,0.624
+P988,S-Methylisothiourea hemisulfate,0,1,-10,0.03,0.269
+P989,S-Methyl-L-thiocitrulline acetate,0,0,-4,0.583,0.997
+P990,S-Nitrosoglutathione,0,0,-6,0.504,0.996
+P991,S-Nitroso-N-acetylpenicillamine,0,0,8,0.449,0.987
+P992,Sodium nitroprusside,0,1,-13,0.014,0.169
+P993,Thiocitrulline,0,0,1,0.585,0.997
+P994,Centrophenoxine hydrochloride,0,0,10,0.331,0.904
+P995,DM 235,0,0,3,0.631,0.997
+P996,Oxiracetam,0,0,2,0.764,0.997
+P997,(-)-3-Methoxynaltrexone hydrochloride,0,0,-10,0.103,0.56
+P998,"(-)-trans-(1S,2S)-U-50488 hydrochloride",0,0,1,0.66,0.997
+P999,(+)-Cyclazocine,0,0,-5,0.838,0.997
+P1000,(+)-N-Allylnormetazocine hydrochloride,0,0,0,0.55,0.997
+P1001,(+/-) trans-U-50488 methanesulfonate,0,0,2,0.709,0.997
+P1002,(+/-)-N-Allylnormetazocine hydrochloride,0,0,-3,0.552,0.997
+P1003,AC 915 oxalate,0,0,6,0.227,0.787
+P1004,Carbetapentane citrate,0,0,-4,0.665,0.997
+P1005,GR-89696 fumarate,0,0,-4,0.577,0.997
+P1006,Guanidinyl-naltrindole di-trifluoroacetate,0,0,-7,0.594,0.997
+P1007,"ICI 204,448 hydrochloride",0,0,-4,0.628,0.997
+P1008,"L-687,384 hydrochloride",0,0,-10,0.193,0.754
+P1009,Levallorphan tartrate,0,0,7,0.49,0.996
+P1010,Loperamide hydrochloride,0,0,8,0.312,0.894
+P1011,Nalbuphine hydrochloride,0,0,0,0.951,0.997
+P1012,Naloxonazine dihydrochloride,0,1,-12,0.024,0.235
+P1013,Naloxone benzoylhydrazone,0,0,8,0.177,0.725
+P1014,Naloxone hydrochloride,0,0,4,0.935,0.997
+P1015,Naltrexone hydrochloride,0,0,-6,0.453,0.99
+P1016,Naltriben methanesulfonate,0,0,-2,0.445,0.985
+P1017,Naltrindole hydrochloride,0,0,-4,0.535,0.997
+P1018,nor-Binaltorphimine dihydrochloride,0,0,3,0.775,0.997
+P1019,Noscapine hydrchloride,0,0,-13,0.43,0.977
+P1020,PRE-084,0,0,3,0.615,0.997
+P1021,SNC80,0,0,2,0.394,0.951
+P1022,U-62066,0,0,2,0.841,0.997
+P1023,U-69593,0,0,-13,0.179,0.726
+P1024,2-Chloroadenosine triphosphate tetrasodium,0,0,3,0.353,0.93
+P1025,2-Methylthioadenosine diphosphate trisodium,0,0,4,0.493,0.996
+P1026,2-Methylthioadenosine triphosphate tetrasodium,0,0,1,0.675,0.997
+P1027,"alpha,beta-Methylene adenosine 5'-triphosphate dilithium",0,0,4,0.513,0.996
+P1028,ARL 67156 trisodium salt,0,0,8,0.744,0.997
+P1029,Azathioprine,0,0,-1,0.984,0.997
+P1030,MRS 2159,0,0,6,0.566,0.997
+P1031,MRS 2179,0,0,-7,0.168,0.71
+P1032,NF 023,0,0,-7,0.668,0.997
+P1033,PPADS,0,0,-1,0.624,0.997
+P1034,PPNDS tetrasodium,0,0,6,0.306,0.885
+P1035,Reactive Blue 2,0,0,1,0.961,0.997
+P1036,Suramin hexasodium,0,0,-1,0.804,0.997
+P1037,Uridine 5'-diphosphate sodium,0,0,-6,0.154,0.681
+P1038,(-)-Tetramisole hydrochloride,0,0,21,0.0,0.006
+P1039,1-(5-Isoquinolinylsulfonyl)-2-methylpiperazine dihydrochloride,0,0,2,0.948,0.997
+P1040,1-(5-Isoquinolinylsulfonyl)-3-methylpiperazine dihydrochloride,0,0,3,0.51,0.996
+P1041,"1,4-Dideoxy-1,4-imino-D-arabinitol",0,0,2,0.565,0.997
+P1042,"2,6-Diamino-4-pyrimidinone",0,0,-11,0.355,0.933
+P1043,"7-Cyclopentyl-5-(4-phenoxy)phenyl-7H-pyrrolo[2,3-d]pyrimidin-4-ylamine",1,0,14,0.044,0.351
+P1044,A3 hydrochloride,0,0,-2,0.408,0.964
+P1045,"Adenosine 3',5'-cyclic monophosphate",0,0,-10,0.258,0.824
+P1046,Aurothioglucose,0,0,0,0.561,0.997
+P1047,BIO,0,1,-43,0.0,0.0
+P1048,Cantharidic Acid,0,1,-29,0.0,0.001
+P1049,Cantharidin,0,1,-40,0.0,0.0
+P1051,CGP 57380,0,0,-7,0.846,0.997
+P1052,CGP-74514A hydrochloride,0,1,-31,0.0,0.0
+P1053,Chelerythrine chloride,0,0,-19,0.068,0.462
+P1054,CK2 Inhibitor 2,0,0,-1,0.547,0.997
+P1055,Cyclosporin A,1,0,14,0.015,0.174
+P1056,DAPH,1,0,14,0.024,0.235
+P1057,Daphnetin,0,0,6,0.66,0.997
+P1058,Dephostatin,0,0,9,0.44,0.985
+P1059,Diacylglycerol Kinase Inhibitor II,0,0,16,0.028,0.255
+P1060,DL-erythro-Dihydrosphingosine,0,0,10,0.628,0.997
+P1061,DL-Stearoylcarnitine chloride,0,1,-13,0.03,0.269
+P1062,Emodin,0,1,-7,0.037,0.307
+P1063,Endothall,0,0,10,0.359,0.937
+P1064,Furegrelate sodium,0,0,-2,0.938,0.997
+P1065,Genistein,0,0,6,0.595,0.997
+P1066,GW2974,0,0,7,0.296,0.871
+P1067,GW5074,0,0,2,0.782,0.997
+P1068,H-8 dihydrochloride,0,0,7,0.234,0.787
+P1069,H-89,0,1,-28,0.001,0.017
+P1070,H-9 dihydrochloride,0,0,-4,0.707,0.997
+P1072,HA-1004 hydrochloride,0,0,-4,0.558,0.997
+P1073,Hispidin,0,0,18,0.458,0.99
+P1074,IC 261,0,0,11,0.059,0.426
+P1075,Indirubin-3'-oxime,0,0,16,0.552,0.997
+P1076,I-OMe-Tyrphostin AG 538,0,0,10,0.027,0.252
+P1077,Kenpaullone,1,0,21,0.001,0.016
+P1078,LFM-A13,1,0,23,0.002,0.033
+P1079,"LY-294,002 hydrochloride",0,0,0,0.484,0.996
+P1080,"Me-3,4-dephostatin",0,0,-1,0.998,1.0
+P1081,ML-7,0,0,-9,0.825,0.997
+P1082,ML-9,0,0,-7,0.921,0.997
+P1083,Myricetin,0,0,8,0.069,0.462
+P1084,Norcantharidin,0,0,-5,0.967,0.997
+P1085,NSC 95397,0,0,-11,0.073,0.471
+P1086,Oleic Acid,0,0,-3,0.587,0.997
+P1087,Olomoucine,0,0,5,0.798,0.997
+P1088,Palmitoyl-DL-Carnitine chloride,0,0,13,0.015,0.174
+P1089,PD 169316,0,0,-21,0.067,0.455
+P1090,"PD 98,059",0,0,-1,0.521,0.997
+P1091,Phorbol 12-myristate 13-acetate,0,1,-49,0.0,0.0
+P1092,Piceatannol,0,0,-12,0.181,0.733
+P1095,Roscovitine,0,0,-1,0.368,0.937
+P1096,Rottlerin,0,0,6,0.209,0.772
+P1097,S(-)-p-Bromotetramisole oxalate,0,0,12,0.326,0.904
+P1098,SB 202190,0,0,-3,0.765,0.997
+P1099,SB 216763,0,0,7,0.719,0.997
+P1100,SB 415286,0,0,-2,0.98,0.997
+P1101,SD-169,0,0,-4,0.81,0.997
+P1102,SP600125,0,1,-22,0.004,0.059
+P1103,Sphingosine,0,0,5,0.519,0.997
+P1104,SU 4312,1,0,16,0.0,0.005
+P1105,SU 5416,0,0,-13,0.055,0.407
+P1106,SU 6656,0,0,-22,0.09,0.53
+P1107,Tamoxifen citrate,0,0,-21,0.229,0.787
+P1108,TBB,0,0,-9,0.102,0.56
+P1109,Tetramisole hydrochloride,0,0,9,0.816,0.997
+P1110,Tyrphostin 1,0,0,5,0.606,0.997
+P1111,Tyrphostin 23,0,0,-6,0.444,0.985
+P1112,Tyrphostin 25,0,0,13,0.105,0.563
+P1113,Tyrphostin 47,0,0,10,0.141,0.661
+P1114,Tyrphostin 51,0,0,11,0.161,0.697
+P1115,Tyrphostin A9,0,0,-95,0.199,0.755
+P1116,Tyrphostin AG 112,0,0,3,0.426,0.973
+P1117,Tyrphostin AG 126,0,0,-10,0.215,0.776
+P1118,Tyrphostin AG 1478,1,0,3,0.064,0.445
+P1119,Tyrphostin AG 34,0,0,8,0.141,0.661
+P1120,Tyrphostin AG 490,0,0,6,0.262,0.827
+P1121,Tyrphostin AG 494,0,0,5,0.335,0.909
+P1122,Tyrphostin AG 527,0,0,11,0.214,0.776
+P1123,Tyrphostin AG 528,0,0,5,0.041,0.334
+P1124,Tyrphostin AG 537,0,0,-8,0.149,0.671
+P1125,Tyrphostin AG 538,0,0,9,0.318,0.899
+P1126,Tyrphostin AG 555,0,0,-7,0.47,0.995
+P1127,Tyrphostin AG 698,0,0,-7,0.636,0.997
+P1128,Tyrphostin AG 808,0,0,-2,0.985,0.997
+P1129,Tyrphostin AG 835,0,0,1,0.539,0.997
+P1130,Tyrphostin AG 879,0,1,-92,0.0,0.0
+P1131,U0126,0,1,-21,0.012,0.156
+P1132,Wortmannin,0,0,17,0.008,0.107
+P1133,Y-27632 dihydrochloride,0,0,8,0.278,0.845
+P1134,ZM 39923 hydrochloride,0,0,14,0.006,0.09
+P1135,(-)-Naproxen sodium,0,0,-11,0.102,0.56
+P1136,(+/-)-Ibuprofen,0,0,1,0.924,0.997
+P1137,1-Methylimidazole,0,0,-2,0.903,0.997
+P1138,Acetylsalicylic acid,0,0,2,0.864,0.997
+P1139,Diclofenac sodium,0,0,2,0.484,0.996
+P1140,Etodolac,0,0,-9,0.102,0.56
+P1141,Indomethacin,0,0,-3,0.833,0.997
+P1142,Ketoprofen,0,0,-1,0.774,0.997
+P1143,Ketorolac tris salt,0,0,0,0.783,0.997
+P1144,loxoprofen,0,0,-5,0.833,0.997
+P1145,Meclofenamic acid sodium,0,0,-10,0.055,0.407
+P1146,Meloxicam sodium,0,0,2,0.715,0.997
+P1147,Niflumic acid,0,1,-13,0.003,0.042
+P1148,Nimesulide,0,0,16,0.018,0.188
+P1149,Oxaprozin,0,0,-5,0.223,0.787
+P1150,Phenylbutazone,0,0,-11,0.063,0.438
+P1151,Piroxicam,0,0,-2,0.898,0.997
+P1152,Resveratrol,0,0,-18,0.09,0.53
+P1153,S(+)-Ibuprofen,0,0,-1,0.777,0.997
+P1154,SC 19220,0,0,-3,0.446,0.985
+P1155,SC-560,0,1,-14,0.001,0.013
+P1156,Sulindac,0,0,-6,0.365,0.937
+P1157,Sulindac sulfone,0,0,-5,0.544,0.997
+P1158,( R)-(-)-DOI hydrochloride,0,0,-3,0.997,1.0
+P1159,(+/-)-8-Hydroxy-DPAT hydrobromide,0,0,-3,0.943,0.997
+P1160,(+/-)-DOI hydrochloride,0,0,5,0.587,0.997
+P1161,1-(1-Naphthyl)piperazine hydrochloride,0,0,-11,0.927,0.997
+P1162,1-(2-Methoxyphenyl)piperazine hydrochloride,0,0,8,0.2,0.755
+P1163,1-(3-Chlorophenyl)piperazine dihydrochloride,0,0,-18,0.087,0.53
+P1164,1-(m-Chlorophenyl)-biguanide hydrochloride,0,0,10,0.727,0.997
+P1165,1-Phenylbiguanide,0,0,6,0.237,0.787
+P1166,2-Methyl-5-hydroxytryptamine maleate,0,0,-7,0.895,0.997
+P1167,"3-Tropanyl-3,5-dichlorobenzoate",0,0,-12,0.74,0.997
+P1168,3-Tropanyl-indole-3-carboxylate hydrochloride,0,0,0,0.785,0.997
+P1169,3-Tropanylindole-3-carboxylate methiodide,0,0,1,0.539,0.997
+P1170,5-Carboxamidotryptamine maleate,0,0,10,0.13,0.631
+P1171,5-Hydroxyindolacetic acid,0,0,9,0.35,0.925
+P1172,5-Hydroxy-L-tryptophan,0,0,10,0.496,0.996
+P1173,5-Methoxy DMT oxalate,0,0,-1,0.862,0.997
+P1174,Alaproclate hydrochloride,0,0,-3,0.785,0.997
+P1175,alpha-Methyl-5-hydroxytryptamine maleate,0,0,-1,0.99,0.999
+P1176,Amperozide hydrochloride,1,0,25,0.008,0.106
+P1177,BMY 7378 dihydrochloride,0,0,2,0.423,0.972
+P1178,BRL 15572,1,0,16,0.0,0.01
+P1179,BRL 54443 maleate,0,0,6,0.387,0.948
+P1180,Buspirone hydrochloride,0,0,-2,0.689,0.997
+P1181,BW 723C86,0,0,-2,0.961,0.997
+P1182,CGS-12066A maleate,0,0,-13,0.093,0.545
+P1183,Citalopram hydrobromide,0,0,10,0.659,0.997
+P1184,Clomipramine hydrochloride,0,0,21,0.152,0.679
+P1185,Cyclobenzaprine hydrochloride,0,0,41,0.0,0.0
+P1186,Cyproheptadine hydrochloride,0,0,42,0.0,0.0
+P1187,Dihydroergotamine methanesulfonate,1,0,42,0.0,0.0
+P1188,Fluoxetine hydrochloride,0,0,-13,0.08,0.502
+P1189,Fluvoxamine maleate,0,0,-2,0.651,0.997
+P1190,GR 113808,0,0,-7,0.504,0.996
+P1191,GR 125487 sulfamate salt,0,0,3,0.746,0.997
+P1192,GR 127935 hydrochloride,0,0,-4,0.629,0.997
+P1193,GR 4661,0,0,-5,0.687,0.997
+P1194,Imipramine hydrochloride,0,0,-10,0.297,0.871
+P1195,Ketanserin tartrate,1,0,18,0.049,0.374
+P1196,L-Tryptophan,0,0,-2,0.727,0.997
+P1197,"LY-278,584 maleate",0,0,3,0.653,0.997
+P1198,"LY-310,762 hydrochloride",0,0,31,0.001,0.011
+P1199,"LY-367,265",1,0,40,0.0,0.0
+P1200,Metergoline,1,0,23,0.005,0.068
+P1201,Methiothepin mesylate,0,0,33,0.0,0.0
+P1202,Methysergide maleate,0,0,-1,0.746,0.997
+P1203,Mianserin hydrochloride,1,0,36,0.0,0.006
+P1204,ML 10302,0,0,-5,0.827,0.997
+P1205,"N,N-Dipropyl-5-carboxamidotryptamine maleate",0,0,8,0.202,0.758
+P1206,NAN-190 hydrobromide,0,0,-6,0.412,0.966
+P1207,N-omega-Methyl-5-hydroxytryptamine oxalate salt,0,0,6,0.926,0.997
+P1208,O-Methylserotonin hydrochloride,0,0,8,0.585,0.997
+P1209,PAPP,1,0,23,0.001,0.024
+P1210,Paroxetine hydrochloride hemihydrate,0,0,6,0.099,0.56
+P1211,Parthenolide,0,0,-11,0.45,0.988
+P1212,Pirenperone,0,0,8,0.019,0.203
+P1213,p-MPPF dihydrochloride,0,0,8,0.205,0.76
+P1214,Quipazine dimaleate,0,0,3,0.44,0.985
+P1215,"Quipazine, 6-nitro-, maleate",0,1,-21,0.0,0.001
+P1216,N-Methylquipazine dimaleate,0,1,-18,0.001,0.021
+P1217,R-(-)-Fluoxetine hydrochloride,0,0,7,0.555,0.997
+P1218,R-(+)-8-Hydroxy-DPAT hydrobromide,0,0,5,0.734,0.997
+P1219,R(+)-UH-301 hydrochloride,0,0,7,0.245,0.801
+P1220,Reserpine,0,0,6,0.189,0.743
+P1221,Ritanserin,0,1,-16,0.0,0.004
+P1222,Ro 04-6790 dihydrochloride,0,0,1,0.763,0.997
+P1223,S(-)-UH-301 hydrochloride,0,0,-1,0.652,0.997
+P1224,S-(+)-Fluoxetine hydrochloride,0,0,-8,0.265,0.831
+P1225,S15535,0,0,-4,0.256,0.82
+P1226,SB 200646 hydrochloride,0,0,-6,0.531,0.997
+P1227,SB 203186,0,0,6,0.551,0.997
+P1228,SB 204070 hydrochloride,0,0,7,0.022,0.218
+P1229,SB 204741,0,0,-4,0.887,0.997
+P1230,SB 206553 hydrochloride,0,0,-1,0.42,0.968
+P1231,SB 224289 hydrochloride,0,0,4,0.101,0.56
+P1232,SB 228357,0,0,15,0.276,0.843
+P1233,SB 269970 hydrochloride,0,0,7,0.127,0.625
+P1234,SB-215505,0,0,-6,0.913,0.997
+P1235,"SDZ-205,557 hydrochloride",0,0,-4,0.516,0.997
+P1236,Serotonin hydrochloride,0,0,16,0.033,0.283
+P1237,Sertraline hydrochloride,0,1,-32,0.003,0.044
+P1238,Spiroxatrine,0,0,14,0.026,0.246
+P1239,SR 57227A,0,0,-1,0.77,0.997
+P1240,Trazodone hydrochloride,0,0,-5,0.367,0.937
+P1241,Trimipramine maleate,0,0,11,0.226,0.787
+P1242,Tryptamine hydrochloride,0,0,-5,0.267,0.833
+P1243,VER-3323 hemifumarate salt,0,1,-24,0.035,0.299
+P1244,WAY-100635 maleate,0,0,11,0.177,0.725
+P1245,Zimelidine dihydrochloride,0,0,-1,0.945,0.997
+P1246,Opipramol dihydrochloride,0,0,-2,0.771,0.997
+P1247,Cysteamine hydrochloride,0,0,-4,0.452,0.989
+P1249,DL-Cycloserine,0,0,-3,0.687,0.997
+P1250,L-Cycloserine,0,0,-1,0.873,0.997
+P1251,N-Oleoylethanolamine,0,0,1,0.79,0.997
+P1252,"L-703,606 oxalate",0,1,-46,0.0,0.0
+P1253,"L-732,138",0,0,5,0.706,0.997
+P1254,"L-733,060 hydrochloride",0,1,-39,0.0,0.007
+P1255,SB 222200,0,0,14,0.119,0.606
+P1256,"WIN 62,577",0,0,7,0.101,0.56
+P1257,Picotamide,0,0,6,0.677,0.997
+P1258,6(5H)-Phenanthridinone,0,0,-7,0.617,0.997
+P1259,"6-Nitroso-1,2-benzopyrone",0,0,-4,0.86,0.997
+P1260,AC-55649,0,1,-5,0.049,0.377
+P1261,Ciprofibrate,0,0,-12,0.121,0.61
+P1262,D-ribofuranosylbenzimidazole,0,0,-8,0.11,0.581
+P1263,Fenofibrate,0,0,-6,0.601,0.997
+P1264,GW1929,0,0,1,0.515,0.997
+P1265,GW7647,0,0,-13,0.145,0.661
+P1266,GW9662,0,1,-13,0.018,0.187
+P1267,TCPOBOP,0,1,-20,0.01,0.128
+P1268,Tetradecylthioacetic acid,0,1,-10,0.001,0.024
+P1269,TTNPB,0,0,11,0.106,0.57
+P1270,Capsazepine,0,0,0,0.989,0.999
+P1271,Dihydrocapsaicin,0,0,-1,0.784,0.997
+P1272,N-Vanillylnonanamide,0,0,3,0.736,0.997
+P1273,SB-366791,0,0,-12,0.067,0.455
+P1274,Vanillic acid diethylamide,0,0,21,0.111,0.581

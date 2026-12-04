@@ -1,0 +1,22 @@
+/* -- Logo ------------------------------------------------------------------ */
+.bd-sidebar-primary .navbar-brand img,
+.bd-sidebar-primary .navbar-brand .logo__image {
+    max-height: 5rem;
+    width: auto;
+    margin: 0 auto;
+}
+
+/* Keep the deeply nested API entries compact. */
+li.toctree-l3 {
+    font-size: 81.25% !important;
+}
+
+li.toctree-l4 {
+    font-size: 75% !important;
+}
+
+/* -- Reduce the font size in data frames ----------------------------------- */
+/* See https://github.com/scverse/cookiecutter-scverse/issues/193 */
+div.cell_output table.dataframe {
+    font-size: 0.8em;
+}

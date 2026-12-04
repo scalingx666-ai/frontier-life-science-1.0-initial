@@ -1,0 +1,35 @@
+schema_version = "1.0"
+artifacts = ["/app/proportions.csv"]
+
+[task]
+name = "paper-to-harbor/nlsdeconv-seqfish-nnls"
+description = "Reproduce the released NLSDeconv soft-threshold least-squares deconvolution of a seqFISH+ mouse brain section against a matched single-cell reference"
+keywords = ["bioinformatics", "spatial-transcriptomics", "deconvolution", "nnls", "seqfish"]
+
+[metadata]
+source_paper = "Chen & Chen, NLSDeconv, Bioinformatics 41(1) btae747 (2025)"
+source_url = "https://doi.org/10.1093/bioinformatics/btae747"
+source_code = "https://github.com/tinachentc/NLSDeconv"
+data_origin = "seqFISH+ example shipped with the NLSDeconv repository, reduced to 2000 genes"
+derivation = "reproduction; solution vendors the released repository at pinned commit and calls Deconv.SLS, expected values are the frozen SLS output on the shipped matrices"
+task_type = "reproduction"
+difficulty = "medium"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 600.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+network_mode = "no-network"

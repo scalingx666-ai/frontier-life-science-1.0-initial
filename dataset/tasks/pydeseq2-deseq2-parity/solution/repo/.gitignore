@@ -1,0 +1,30 @@
+# Temp files
+.DS_Store
+*~
+buck-out/
+
+# Compiled files
+.venv/
+__pycache__/
+.*cache/
+
+# Distribution / packaging
+/dist/
+
+# Tests and coverage
+/data/
+/node_modules/
+/.coverage*
+
+# docs
+/docs/generated/
+/docs/_build/
+
+# Sphinx gallery output
+output_files/
+docs/auto_examples/
+docs/sg_execution_times.rst
+
+# Requirement files
+uv.lock
+requirements.txt

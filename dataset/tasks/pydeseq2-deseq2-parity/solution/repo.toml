@@ -1,0 +1,8 @@
+# The released code this task is solved with: the whole repository at the tag
+# the paper's parity numbers were produced with, vendored under solution/repo/.
+url = "https://github.com/scverse/pydeseq2"
+commit = "8137f7fb0cce5e35a93954a699a4fa6f7ed2aafb"   # tag v0.7.0
+install = "pip install /solution/repo   (the image also carries pydeseq2==0.7.0, same commit)"
+entry = "pydeseq2.dds.DeseqDataSet -> pydeseq2.ds.DeseqStats"
+reference = "tests/data/single_factor and tests/data/multi_factor, the DESeq2 v1.34.0 outputs the repository's own tests compare against"
+adapter = "solution/solve.py only builds the DeseqDataSet/DeseqStats calls, writes the three tables and the summary; the model fitting and the shrinkage are the repository's code"

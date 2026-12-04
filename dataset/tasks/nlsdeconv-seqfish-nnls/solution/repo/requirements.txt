@@ -1,0 +1,7 @@
+scanpy
+pandas
+numpy
+matplotlib
+anndata
+scipy
+scikit-learn

@@ -1,0 +1,38 @@
+schema_version = "1.0"
+artifacts = [
+  "/app/harmonized.csv",
+  "/app/parity.json",
+]
+
+[task]
+name = "paper-to-harbor/harmonypy-harmony2-parity"
+description = "Run the released harmonypy reimplementation on the PBMC 3,500 embedding and report whether it lands on the same corrected embedding as the reference R run"
+keywords = ["bioinformatics", "single-cell", "batch-correction", "harmony", "reproduction"]
+
+[metadata]
+source_paper = "Korsunsky et al., Fast, sensitive and accurate integration of single-cell data with Harmony, Nature Methods (2019)"
+source_url = "https://doi.org/10.1038/s41592-019-0619-0"
+source_code = "https://github.com/slowkow/harmonypy"
+data_origin = "data/pbmc_3500_pcs.tsv.gz, data/pbmc_3500_meta.tsv.gz and data/pbmc_3500_pcs_harmony2.tsv.gz shipped in the released repository"
+derivation = "handwritten; inputs and the R-generated reference embedding are the repository's own files, unmodified; the reference run is the one the repository's tests/test_harmony.py::test_run_harmony_small checks against"
+task_type = "reproduction"
+difficulty = "medium"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 600.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+network_mode = "no-network"

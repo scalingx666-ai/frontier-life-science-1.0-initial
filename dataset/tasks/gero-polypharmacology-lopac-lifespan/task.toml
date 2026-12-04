@@ -1,0 +1,35 @@
+schema_version = "1.0"
+artifacts = ["/app/ranking.tsv"]
+
+[task]
+name = "paper-to-harbor/gero-polypharmacology-lopac-lifespan"
+description = "Use the released chemprop model from the polypharmacology-of-longevity paper to rank the LOPAC library by predicted multi-target GPCR engagement"
+keywords = ["bioinformatics", "drug-discovery", "polypharmacology", "longevity", "aging", "gpcr", "chemprop", "compound-prioritization"]
+
+[metadata]
+source_paper = "Avchaciov et al., Multiple Targets, One Goal: Compounding life-extending effects through Polypharmacology, Aging Cell (2025)"
+source_url = "https://doi.org/10.1111/acel.70054"
+source_code = "https://github.com/gero-ai/polypharmacological_longevity"
+data_origin = "LOPAC1280 compound structures and measured C. elegans lifespan effects released with the paper (notebooks/data/LOPAC_lifespan.csv); labels withheld from the agent image"
+derivation = "run the released 29-task aminergic-GPCR chemprop checkpoint on the LOPAC structures, aggregate per-compound target counts into a polypharmacology score, and score the ranking against the measured lifespan-extension labels"
+task_type = "target_discovery"
+difficulty = "medium"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 3600.0
+cpus = 4
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "no-network"

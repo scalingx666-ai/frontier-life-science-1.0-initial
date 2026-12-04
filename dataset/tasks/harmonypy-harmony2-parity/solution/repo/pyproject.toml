@@ -1,0 +1,80 @@
+[build-system]
+requires = ["scikit-build-core>=0.10", "nanobind>=2.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "harmonypy"
+version = "2.1.0"
+description = "Batch correction for single-cell data using the Harmony algorithm with a C++ Armadillo backend."
+readme = "README.md"
+license = "GPL-3.0-or-later"
+requires-python = ">=3.9"
+authors = [
+    { name = "Kamil Slowikowski", email = "kslowikowski@gmail.com" },
+    { name = "John Arevalo", email = "johnarevalo@gmail.com" }
+]
+keywords = ["harmony", "batch-correction", "integration", "single-cell", "bioinformatics"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Natural Language :: English",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: C++",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy",
+]
+
+[project.optional-dependencies]
+test = [
+    "pandas",
+    "pytest>=8.4.2",
+    "scipy",
+]
+
+[project.urls]
+Homepage = "https://github.com/slowkow/harmonypy"
+Repository = "https://github.com/slowkow/harmonypy"
+Issues = "https://github.com/slowkow/harmonypy/issues"
+Changelog = "https://github.com/slowkow/harmonypy/blob/master/CHANGELOG.md"
+
+[tool.scikit-build]
+wheel.packages = ["harmonypy"]
+sdist.exclude = ["scripts", "figures", "data", "tests", "notebooks", ".claude", ".cursor", ".github"]
+build.verbose = true
+build-dir = "/tmp/harmonypy-build/{wheel_tag}"
+ninja.make-fallback = true
+
+[tool.scikit-build.cmake.define]
+CMAKE_BUILD_TYPE = "Release"
+
+[tool.cibuildwheel]
+build = "cp39-* cp310-* cp311-* cp312-* cp313-* cp314-*"
+skip = "*-musllinux_* *-win32 *-manylinux_i686"
+test-requires = ["pytest"]
+test-command = "mkdir -p /tmp/hptest/data && cp -r {project}/tests /tmp/hptest/ && cp {project}/data/pbmc_3500_*.tsv.gz /tmp/hptest/data/ && cd /tmp/hptest && pytest tests/test_harmony.py -v"
+
+[tool.cibuildwheel.linux]
+archs = ["x86_64", "aarch64"]
+# Build on manylinux_2_28 (AlmaLinux 8, gcc-toolset >= 12). The older
+# manylinux2014 image ships gcc 10.2.1, but recent NumPy releases no longer
+# publish manylinux2014 wheels and require gcc >= 10.3, so the wheel test step
+# tried to build NumPy from source and failed. manylinux_2_28 has both a new
+# enough compiler and prebuilt NumPy wheels.
+manylinux-x86_64-image = "manylinux_2_28"
+manylinux-aarch64-image = "manylinux_2_28"
+
+[tool.cibuildwheel.macos]
+archs = ["x86_64", "arm64"]
+
+[tool.cibuildwheel.macos.environment]
+MACOSX_DEPLOYMENT_TARGET = "11.0"

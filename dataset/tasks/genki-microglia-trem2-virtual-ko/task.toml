@@ -1,0 +1,35 @@
+schema_version = "1.0"
+artifacts = ["/app/targets.tsv"]
+
+[task]
+name = "paper-to-harbor/genki-microglia-trem2-virtual-ko"
+description = "Use the released GenKI graph-autoencoder framework to rank genes whose regulatory state depends on TREM2 in wild-type microglia"
+keywords = ["bioinformatics", "single-cell", "gene-regulatory-network", "virtual-knockout", "target-discovery", "alzheimer", "trem2"]
+
+[metadata]
+source_paper = "Yang et al., Gene knockout inference with variational graph autoencoder learning single-cell gene regulatory networks, Nucleic Acids Research (2023)"
+source_url = "https://doi.org/10.1093/nar/gkad450"
+source_code = "https://github.com/yjgeno/GenKI"
+data_origin = "microglial_seurat_WT.h5ad released with GenKI (cuprizone Trem2 wild-type microglia, 1139 cells x 3000 HVGs); raw counts layer removed, .X unchanged"
+derivation = "virtual knockout; expected set is the 128 genes reported with FDR < 0.05 after TREM2 knockout in the companion scTenifoldKnk analysis, scored as top-K overlap rather than numeric equality"
+task_type = "target_discovery"
+difficulty = "medium"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 3600.0
+cpus = 2
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "no-network"

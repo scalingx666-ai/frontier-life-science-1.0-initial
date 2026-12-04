@@ -1,0 +1,7 @@
+# The released code this task is solved with: the NLSDeconv repository at the
+# pinned commit the shipped example comes from, vendored under solution/repo/.
+url = "https://github.com/tinachentc/NLSDeconv"
+commit = "3bbe0a53a8b0f6798eacf7eab9f7298742fd27fd"
+entry = "deconv.Deconv(ad_sc, ad_st, flist=...).SLS()  -- solution/repo/deconv.py"
+reference = "tests/expected/proportions_reference.csv, frozen from the released SLS run on the shipped seqFISH+ section"
+adapter = "solution/solve.py only builds the two AnnData objects and calls the released Deconv.SLS estimator, then writes the proportions table; the least-squares solve, non-negativity clamp and row renormalisation are the repository's code"

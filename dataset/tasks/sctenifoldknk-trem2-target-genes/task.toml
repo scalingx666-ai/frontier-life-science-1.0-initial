@@ -1,0 +1,35 @@
+schema_version = "1.0"
+artifacts = ["/app/targets.tsv"]
+
+[task]
+name = "paper-to-harbor/sctenifoldknk-trem2-target-genes"
+description = "Use the released scTenifoldKnk virtual-knockout framework to rank the genes whose regulation depends on TREM2 in cuprizone microglia"
+keywords = ["bioinformatics", "single-cell", "gene-regulatory-network", "target-discovery", "alzheimer", "trem2"]
+
+[metadata]
+source_paper = "Osorio et al., scTenifoldKnk: an efficient virtual knockout tool for gene function predictions via single-cell gene regulatory network perturbation, Patterns (2022)"
+source_url = "https://doi.org/10.1016/j.patter.2022.100434"
+source_code = "https://github.com/cailab-tamu/scTenifoldKnk"
+data_origin = "matrix_WT.mtx / matrix_KO.mtx and their gene and barcode lists under inst/manuscript/TREM2/Data (GSE130626, Trem2 WT vs KO cuprizone microglia)"
+derivation = "target discovery; expected set is the 128 genes reported with FDR < 0.05 in inst/manuscript/TREM2/Results/drTREM2.csv, scored as top-K overlap rather than numeric equality"
+task_type = "target_discovery"
+difficulty = "medium"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 900.0
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 1800.0
+cpus = 2
+memory_mb = 8192
+storage_mb = 8192
+network_mode = "no-network"

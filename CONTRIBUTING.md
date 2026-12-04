@@ -56,6 +56,9 @@ present in the authors' repository, or that routine is load-bearing for the grad
 - The Dockerfile must build from public resources with versions pinned. No `pip install <pkg>` without a
   version, no `latest`, no download at solve time.
 - Any large artifact the method needs (checkpoint, GRN, index) ships in `environment/`, not fetched.
+- `bash tools/check_reproducibility.sh dataset/tasks/<task>` shows the two runs bit-identical (equal SHA-256
+  of every declared artifact) and `reward=1.0`. If the method is stochastic, the random seed **and** the
+  thread count must be pinned; multi-threaded BLAS reductions are the usual source of 1e-5 drift.
 
 ### 2.4 At least one negative case is graded 0
 

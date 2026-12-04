@@ -4,7 +4,19 @@ The only thing added on top of the authors' code is I/O: read the shipped
 AnnData, knock out TREM2 with the GenKI facade, and write the ranking in the
 contract format.
 """
+import os
 import sys
+
+# Single-threaded BLAS/torch kernels: multi-threaded reductions change the
+# summation order from run to run, which shows up as 1e-5 noise in the scores
+# and makes the artifact hash unstable.
+os.environ["OMP_NUM_THREADS"] = "1"
+os.environ["MKL_NUM_THREADS"] = "1"
+
+import torch  # noqa: E402
+
+torch.set_num_threads(1)
+torch.manual_seed(8096)
 
 sys.path.insert(0, "/solution/repo")
 

@@ -14,7 +14,6 @@ tags:
   - scientific-reproduction
   - drug-discovery
   - target-discovery
----
 
 # Frontier Life Science 1.0 (initial)
 
@@ -140,6 +139,33 @@ bash tools/verify_in_docker.sh dataset/tasks/gero-polypharmacology-lopac-lifespa
 Each `task.toml` pins CPU, memory, storage and `network_mode = "no-network"`; the agent timeout is
 1800 s except `gero-polypharmacology-lopac-lifespan` (3600 s, 1,256 compounds through a message-passing
 network).
+
+## Reproducibility
+
+`tools/check_reproducibility.sh dataset/tasks/<task>` runs a task's reference solution **twice** in the
+same image, hashes every declared artifact with SHA-256, compares the two runs, then grades the first one.
+All six tasks pass both halves:
+
+| Task | solve run 1 | solve run 2 | artifact hash | reward |
+|---|---|---|---|---|
+| `pydeseq2-deseq2-parity` | rc=0 | rc=0 | identical | 1.0 |
+| `harmonypy-harmony2-parity` | rc=0 | rc=0 | identical | 1.0 |
+| `nlsdeconv-seqfish-nnls` | rc=0 | rc=0 | identical | 1.0 |
+| `sctenifoldknk-trem2-target-genes` | rc=0 | rc=0 | identical | 1.0 |
+| `genki-microglia-trem2-virtual-ko` | rc=0 | rc=0 | identical | 1.0 |
+| `gero-polypharmacology-lopac-lifespan` | rc=0 | rc=0 | identical | 1.0 |
+
+One real instability was caught this way. `genki-microglia-trem2-virtual-ko` first produced the *same gene
+order* on both runs but scores differing at the 5th significant digit (APOE 1.10619e6 vs 1.10621e6), because
+multi-threaded torch reductions change summation order between runs. The adapter now pins
+`OMP_NUM_THREADS=1`, `MKL_NUM_THREADS=1` and `torch.set_num_threads(1)`; the two runs are bit-identical and
+the hash is stable.
+
+**Known gap.** The double-run check proves stability *inside a built image*. It does not prove that the same
+image rebuilds to the same environment: the base images use floating tags (`python:3.11-slim`,
+`python:3.12-slim`) and `genki`, `gero`, `nlsdeconv` install some transitive dependencies without versions.
+A rebuild months from now may resolve differently and must be re-checked with the same script. Pinning base
+digests and full `requirements.lock` files is the next hardening step.
 
 ## Provenance
 

@@ -109,6 +109,23 @@ bash tools/verify_in_docker.sh dataset/tasks/gero-polypharmacology-lopac-lifespa
 
 每道题的 `task.toml` 都 pin 了 CPU、内存、存储，并设 `network_mode = "no-network"`；agent 超时统一 1800 秒，`gero-polypharmacology-lopac-lifespan` 例外（3600 秒，1,256 个化合物要过一遍消息传递网络）。
 
+## 可复现性
+
+`tools/check_reproducibility.sh dataset/tasks/<task>` 会把同一道题的参考解在**同一个镜像里跑两遍**，对每个声明的交付物算 SHA-256、比对两次结果，然后再判分。六道题全部通过：
+
+| 任务 | 第 1 次 | 第 2 次 | 交付物哈希 | reward |
+|---|---|---|---|---|
+| `pydeseq2-deseq2-parity` | rc=0 | rc=0 | 一致 | 1.0 |
+| `harmonypy-harmony2-parity` | rc=0 | rc=0 | 一致 | 1.0 |
+| `nlsdeconv-seqfish-nnls` | rc=0 | rc=0 | 一致 | 1.0 |
+| `sctenifoldknk-trem2-target-genes` | rc=0 | rc=0 | 一致 | 1.0 |
+| `genki-microglia-trem2-virtual-ko` | rc=0 | rc=0 | 一致 | 1.0 |
+| `gero-polypharmacology-lopac-lifespan` | rc=0 | rc=0 | 一致 | 1.0 |
+
+这一步真的抓到了一个不稳定项。`genki-microglia-trem2-virtual-ko` 最初两次运行的**基因顺序完全相同**，但 score 在第 5 位有效数字上就不一样了（APOE 1.10619e6 vs 1.10621e6），原因是多线程 torch 归约的求和顺序每次不同。现在适配层固定了 `OMP_NUM_THREADS=1`、`MKL_NUM_THREADS=1` 和 `torch.set_num_threads(1)`，两次运行逐位一致，哈希稳定。
+
+**已知缺口**：双跑只证明“同一个已构建的镜像内稳定”，不证明“几个月后重新构建能得到同一套环境”。基础镜像用的是浮动 tag（`python:3.11-slim`、`python:3.12-slim`），`genki`、`gero`、`nlsdeconv` 的部分间接依赖没锁版本。重构建可能会解析到不同版本，届时必须用同一个脚本重验。下一步硬化是把 base image 固定到 digest、并给每个任务补 `requirements.lock`。
+
 ## 数据来源与许可
 
 每道题都随仓库发布作者公开的数据（或与之逐字节一致的派生文件），以及作者代码，并保留其原始许可证。论文 DOI 与仓库地址记在各 `task.toml` 的 `[metadata]` 里。两个数据文件偏大：`genki-microglia-trem2-virtual-ko` 带一个 66 MB 的 GRN 产物，`sctenifoldknk-trem2-target-genes` 带一个 22 MB 的计数矩阵。

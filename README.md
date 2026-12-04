@@ -1,5 +1,7 @@
 # Frontier Life Science 1.0 (initial)
 
+[English](README.md) | [中文](README.zh-CN.md)
+
 Six Harbor tasks in frontier life science. Each task is one paper's research question, and its
 reference solution is **the authors' own released code**: the agent has to run the published method
 on the published inputs and produce a result, not re-derive a statistic from a published result

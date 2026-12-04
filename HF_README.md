@@ -3,6 +3,7 @@ license: apache-2.0
 pretty_name: Frontier Life Science 1.0 (initial)
 language:
   - en
+  - zh
 size_categories:
   - n<1K
 tags:
@@ -16,6 +17,8 @@ tags:
 ---
 
 # Frontier Life Science 1.0 (initial)
+
+[English](README.md) | [中文](README.zh-CN.md)
 
 Six Harbor tasks in frontier life science. Each task is one paper's research question, and its
 reference solution is **the authors' own released code**: the agent has to run the published method
